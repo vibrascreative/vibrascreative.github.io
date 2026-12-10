@@ -1,0 +1,10 @@
+# Nunca versionar segredos
+.env
+.env.*
+*.key
+# Sistema / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+__pycache__/

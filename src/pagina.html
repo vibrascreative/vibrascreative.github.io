@@ -1,0 +1,474 @@
+<!doctype html>
+<!--
+  VIBRAS Creative · página gerada por src/build.py a partir de src/pagina.html + src/locales/{{codigo}}.json
+  Não edite este arquivo dentro de /site: edite a fonte e rode `python src/build.py`.
+-->
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{seo_titulo}}</title>
+  <meta name="description" content="{{seo_descricao}}">
+  {{seo_links}}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VIBRAS Creative">
+  <meta property="og:title" content="{{seo_titulo}}">
+  <meta property="og:description" content="{{seo_descricao}}">
+  <meta property="og:image" content="{{og_imagem}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#080808">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="{{raiz}}assets/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="{{raiz}}assets/marca/icone-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="{{raiz}}assets/marca/icone-180.png">
+  <link rel="preload" href="{{raiz}}assets/fontes/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{raiz}}assets/fontes/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{raiz}}assets/marca/v-simbolo.png" as="image">
+  <link rel="stylesheet" href="{{raiz}}estilo.css">
+  <script type="application/ld+json">{{jsonld}}</script>
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">{{pular}}</a>
+
+<!-- ═══ TOPO ═══════════════════════════════════════════════════════════ -->
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="VIBRAS Creative, {{inicio}}">
+    <img src="{{raiz}}assets/marca/v-simbolo.png" alt="" class="marca-v" width="38" height="35">
+    <span class="marca-texto"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
+  </a>
+
+  <nav class="menu" id="menu" aria-label="{{nav_rotulo}}">
+    <a href="#estudio">{{nav_estudio}}</a>
+    <a href="#servicos">{{nav_servicos}}</a>
+    <a href="#projetos">{{nav_projetos}}</a>
+    <a href="#processo">{{nav_processo}}</a>
+    <a href="#contato" class="menu-cta">{{nav_contato}}</a>
+  </nav>
+
+  <div class="topo-direita">
+    <div class="idiomas" role="group" aria-label="{{idioma_rotulo}}">{{seletor_idiomas}}</div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" data-abrir="{{menu_abrir}}" data-fechar="{{menu_fechar}}">
+      <span class="sr">{{menu_abrir}}</span><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ═══ 00 · ABERTURA ════════════════════════════════════════════════
+       Desenhada ao vivo em <canvas> (app.js → Abertura). A rolagem conduz:
+       0–0.33 o fio de luz traça a curva do V · 0.33–0.66 a curva vira grade
+       · 0.66–1 a grade se assenta numa página. Cada .momento aparece na sua faixa. -->
+  <section id="inicio" class="cine" style="--altura: 440vh" aria-label="{{hero_rotulo}}">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-vinheta" aria-hidden="true"></div>
+
+      <div class="momento momento--1" data-de="0" data-ate="0.3">
+        <div class="hero-texto">
+          <h1 class="titulo-abertura" lang="en">Where vision <br>meets <em>design.</em></h1>
+          <p class="apoio">{{hero_apoio}}</p>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.36" data-ate="0.64">
+        <div class="hero-texto">
+          <p class="destaque">{{hero_m2}}</p>
+        </div>
+      </div>
+      <div class="momento momento--centro" data-de="0.72" data-ate="1">
+        <div class="hero-texto">
+          <p class="destaque">{{hero_m3}}</p>
+          <a href="#contato" class="botao">{{hero_cta}} <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="cine-dica" aria-hidden="true"><span></span>{{role}}</div>
+    </div>
+  </section>
+
+  <!-- ═══ 01 · ESTÚDIO (arte à direita) ═════════════════════════════════
+       Os fios da arte se curvam e se abrem com a rolagem (app.js → bloco 4b);
+       a linha "Pensado para" gira pelos nichos atendidos (app.js → bloco 4c). -->
+  <section id="estudio" class="secao" aria-labelledby="t-estudio">
+    <div class="arte arte--direita arte--svg arte--viva" aria-hidden="true">{{svg_estudio}}</div>
+    <div class="secao-grade">
+      <div class="painel revelar">
+        <span class="rotulo">01 <b>/</b> {{nav_estudio}}</span>
+        <h2 id="t-estudio">{{estudio_titulo}}</h2>
+        <p class="lead">{{estudio_p1}}</p>
+        <p class="nichos" aria-hidden="true"><span class="nichos-pre">{{estudio_para}}</span><span class="nichos-giro" data-itens="{{estudio_nichos}}"></span></p>
+        <p>{{estudio_p2}}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ O NOME · o significado de cada letra de VIBRAS ═════════════════
+       Interlúdio sem número entre Estúdio e Serviços. As letras entram em sequência;
+       no computador ficam em 6 colunas, no celular viram uma lista (letra + texto).
+       Palavras em inglês (origem da sigla); no PT a tradução aparece ao lado. -->
+  <section id="nome" class="secao sigla" aria-labelledby="t-nome">
+    <div class="sigla-cabecalho revelar">
+      <span class="rotulo">{{nome_rotulo}}</span>
+      <h2 id="t-nome">{{nome_titulo}}</h2>
+    </div>
+    <ol class="sigla-lista">
+      <li class="sigla-item revelar" style="--d:0">
+        <span class="sigla-letra" aria-hidden="true">V</span>
+        <h3 class="sigla-palavra">Vision<span class="sigla-trad">{{sg1_trad}}</span></h3>
+        <p>{{sg1_texto}}</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:1">
+        <span class="sigla-letra" aria-hidden="true">I</span>
+        <h3 class="sigla-palavra">Innovation<span class="sigla-trad">{{sg2_trad}}</span></h3>
+        <p>{{sg2_texto}}</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:2">
+        <span class="sigla-letra" aria-hidden="true">B</span>
+        <h3 class="sigla-palavra">Branding<span class="sigla-trad">{{sg3_trad}}</span></h3>
+        <p>{{sg3_texto}}</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:3">
+        <span class="sigla-letra" aria-hidden="true">R</span>
+        <h3 class="sigla-palavra">Responsiveness<span class="sigla-trad">{{sg4_trad}}</span></h3>
+        <p>{{sg4_texto}}</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:4">
+        <span class="sigla-letra" aria-hidden="true">A</span>
+        <h3 class="sigla-palavra">Aesthetics<span class="sigla-trad">{{sg5_trad}}</span></h3>
+        <p>{{sg5_texto}}</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:5">
+        <span class="sigla-letra" aria-hidden="true">S</span>
+        <h3 class="sigla-palavra">Strategy<span class="sigla-trad">{{sg6_trad}}</span></h3>
+        <p>{{sg6_texto}}</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ═══ 02 · SERVIÇOS (arte de fundo + lista editorial) ═══════════════
+       Cada cartão entra em sequência; o desenho em linha se traça quando o cartão
+       está no centro da tela (celular) ou sob o cursor (computador). -->
+  <section id="servicos" class="secao secao--larga" aria-labelledby="t-servicos">
+    <div class="arte arte--fundo arte--svg" aria-hidden="true">{{svg_servicos}}</div>
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">02 <b>/</b> {{nav_servicos}}</span>
+      <h2 id="t-servicos">{{servicos_titulo}}</h2>
+    </div>
+    <ol class="servicos">
+      <li class="painel servico revelar" style="--d:0">
+        <span class="servico-n" aria-hidden="true">i.</span>
+        <h3>{{s1_titulo}}</h3>
+        <p>{{s1_texto}}</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><rect class="traco" pathLength="1" x="5" y="9" width="38" height="30" rx="3"/><path class="traco" pathLength="1" d="M5 16h38"/><path class="traco" pathLength="1" d="M11 24h16M11 30h10"/></svg>
+      </li>
+      <li class="painel servico revelar" style="--d:1">
+        <span class="servico-n" aria-hidden="true">ii.</span>
+        <h3>{{s2_titulo}}</h3>
+        <p>{{s2_texto}}</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><rect class="traco" pathLength="1" x="6" y="10" width="36" height="28" rx="2"/><path class="traco" pathLength="1" d="M12 10v28M36 10v28"/><path class="traco" pathLength="1" d="M21 19l8 5-8 5z"/></svg>
+      </li>
+      <li class="painel servico revelar" style="--d:2">
+        <span class="servico-n" aria-hidden="true">iii.</span>
+        <h3>{{s3_titulo}}</h3>
+        <p>{{s3_texto}}</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><path class="traco" pathLength="1" d="M8 36C16 10 32 38 40 12"/><path class="traco" pathLength="1" d="M8 36L18 22M40 12L30 26"/><circle class="traco" pathLength="1" cx="18" cy="22" r="2.2"/><circle class="traco" pathLength="1" cx="30" cy="26" r="2.2"/></svg>
+      </li>
+      <li class="painel servico revelar" style="--d:3">
+        <span class="servico-n" aria-hidden="true">iv.</span>
+        <h3>{{s4_titulo}}</h3>
+        <p>{{s4_texto}}</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><circle class="traco" pathLength="1" cx="24" cy="12" r="4"/><circle class="traco" pathLength="1" cx="11" cy="34" r="4"/><circle class="traco" pathLength="1" cx="37" cy="34" r="4"/><path class="traco" pathLength="1" d="M22 16l-9 14M26 16l9 14M15 34h18"/></svg>
+      </li>
+    </ol>
+    <p class="painel nota revelar">{{servicos_nota}}</p>
+  </section>
+
+  <!-- ═══ 03 · PROJETOS CONCEITUAIS (galeria horizontal conduzida pela rolagem) ═
+       No desktop a seção "prende" e a rolagem vertical anda o trilho na horizontal.
+       No celular/tablet vira carrossel nativo com arraste (scroll-snap).
+       O mini-site que chega ao centro "toca": rola sozinho por dentro (3 telas)
+       e ganha a animação do seu nicho. "Ver projeto" abre em tela cheia (<dialog>),
+       onde cada mini-site tem rolagem própria: elementos entram ao rolar e a
+       animação do nicho é comandada pela rolagem (app.js → bloco 5, visor). -->
+  <section id="projetos" class="projetos" aria-labelledby="t-projetos">
+    <div class="projetos-palco">
+      <div class="painel projetos-cabecalho revelar">
+        <span class="rotulo">03 <b>/</b> {{nav_projetos}}</span>
+        <h2 id="t-projetos">{{projetos_titulo}}</h2>
+        <p>{{projetos_texto}}</p>
+      </div>
+      <div class="trilho" tabindex="0" aria-label="{{projetos_trilho}}">
+
+        <article class="projeto" aria-labelledby="p1-nome">
+          <div class="tela m-calma" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>maisoncalma</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>Maison Calma</b><span>{{p_nav}}</span></div>
+                <div class="mk-hero">
+                  <div><p class="mk-titulo">{{p1_headline}}</p><span class="mk-botao">{{p1_botao}}</span></div>
+                  <div class="mk-arte"><i></i></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">{{p1_s2_titulo}}</p>
+                <div class="mk-cards"><div><i></i><b>{{p1_c1}}</b></div><div><i></i><b>{{p1_c2}}</b></div><div><i></i><b>{{p1_c3}}</b></div></div>
+              </div>
+              <div class="mk-tela mk-duas">
+                <div><p class="mk-sub">{{p1_s4_titulo}}</p><p class="mk-frase">{{p1_s4_texto}}</p></div>
+                <div class="mk-cena"><i class="c-janela"></i><i class="c-luz"></i><i class="c-banco"></i><i class="c-vaso"></i></div>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-sub">{{p1_s3_titulo}}</p>
+                <div class="mk-dias">{{mk_dias}}</div>
+                <span class="mk-botao">{{p1_botao}}</span>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p1-nome">Maison Calma</h3>
+            <p><strong>{{p1_nicho}}</strong> · {{p1_texto}}</p>
+          </div>
+        </article>
+
+        <article class="projeto" aria-labelledby="p2-nome">
+          <div class="tela m-traco" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>tracoarquitetura</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>TRAÇO</b><span>{{p_nav}}</span></div>
+                <div class="mk-hero">
+                  <p class="mk-titulo">{{p2_headline}}</p>
+                  <div class="mk-arte"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">{{p2_s2_titulo}}</p>
+                <div class="mk-galeria"><figure><i></i><figcaption>Casa Ipê</figcaption></figure><figure><i></i><figcaption>Loft Centro</figcaption></figure><figure><i></i><figcaption>Estúdio Alto</figcaption></figure></div>
+              </div>
+              <div class="mk-tela mk-duas">
+                <div><p class="mk-sub">{{p2_s4_titulo}}</p><ol class="mk-passos"><li>{{p2_e1}}</li><li>{{p2_e2}}</li><li>{{p2_e3}}</li></ol></div>
+                <svg class="mk-planta" viewBox="0 0 200 140"><path pathLength="1" style="--o:0" d="M10 10H190V130H10Z"/><path pathLength="1" style="--o:1" d="M90 10V62M90 88V130"/><path pathLength="1" style="--o:2" d="M10 70H56M82 70H190"/><path pathLength="1" style="--o:3" d="M56 70Q56 46 80 46"/><path pathLength="1" style="--o:4" d="M90 62Q114 62 114 86"/><path pathLength="1" style="--o:5" d="M28 127H72M28 133H72"/><path pathLength="1" style="--o:6" d="M122 92H170V118H122Z"/><circle pathLength="1" style="--o:7" cx="46" cy="40" r="13"/></svg>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-titulo">{{p2_s3_titulo}}</p>
+                <p class="mk-linha">{{p2_s3_texto}}</p>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p2-nome">Traço Arquitetura</h3>
+            <p><strong>{{p2_nicho}}</strong> · {{p2_texto}}</p>
+          </div>
+        </article>
+
+        <article class="projeto" aria-labelledby="p3-nome">
+          <div class="tela m-navalha" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>navalhaeco</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>Navalha &amp; Co.</b><span>{{p_nav}}</span></div>
+                <div class="mk-hero">
+                  <div class="mk-arte"><i></i></div>
+                  <div><p class="mk-titulo">{{p3_headline}}</p><span class="mk-botao">{{p3_botao}}</span></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">{{p3_s2_titulo}}</p>
+                <ul class="mk-lista"><li><b>{{p3_l1}}</b><span>40 min</span></li><li><b>{{p3_l2}}</b><span>30 min</span></li><li><b>{{p3_l3}}</b><span>70 min</span></li></ul>
+              </div>
+              <div class="mk-tela mk-duas">
+                <div class="mk-cadeira"><i class="b-encosto"></i><i class="b-braco"></i><i class="b-assento"></i><i class="b-base"></i><i class="b-pe"></i></div>
+                <div><p class="mk-sub">{{p3_s4_titulo}}</p><p class="mk-frase">{{p3_s4_texto}}</p></div>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-sub">{{p3_s3_titulo}}</p>
+                <div class="mk-horas"><span>10:00</span><span class="on">11:30</span><span>14:00</span><span>16:30</span></div>
+                <span class="mk-botao">{{p3_botao}}</span>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p3-nome">Navalha &amp; Co.</h3>
+            <p><strong>{{p3_nicho}}</strong> · {{p3_texto}}</p>
+          </div>
+        </article>
+
+        <article class="projeto" aria-labelledby="p4-nome">
+          <div class="tela m-nogal" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>ateliernogal</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>Atelier Nogal</b><span>{{p_nav}}</span></div>
+                <div class="mk-hero">
+                  <p class="mk-titulo">{{p4_headline}}</p>
+                  <div class="mk-arte"><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">{{p4_s2_titulo}}</p>
+                <div class="mk-colecao"><figure><i class="f-cadeira"></i><figcaption>Cadeira Aro</figcaption></figure><figure><i class="f-mesa"></i><figcaption>Mesa Raiz</figcaption></figure><figure><i class="f-luz"></i><figcaption>Luminária Fio</figcaption></figure></div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">{{p4_s4_titulo}}</p>
+                <p class="mk-frase">{{p4_s4_texto}}</p>
+                <div class="mk-amostras"><figure><i></i><figcaption>{{p4_m1}}</figcaption></figure><figure><i></i><figcaption>{{p4_m2}}</figcaption></figure><figure><i></i><figcaption>{{p4_m3}}</figcaption></figure></div>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-titulo">{{p4_s3_titulo}}</p>
+                <span class="mk-botao">{{p4_botao}}</span>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p4-nome">Atelier Nogal</h3>
+            <p><strong>{{p4_nicho}}</strong> · {{p4_texto}}</p>
+          </div>
+        </article>
+
+      </div>
+      <div class="projetos-progresso" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ═══ 04 · EXPERIÊNCIA DIGITAL (peça interativa em canvas) ══════════ -->
+  <section id="experiencia" class="secao experiencia" aria-labelledby="t-experiencia">
+    <div class="experiencia-grade">
+      <div class="painel revelar">
+        <span class="rotulo">04 <b>/</b> {{exp_rotulo}}</span>
+        <h2 id="t-experiencia">{{exp_titulo}}</h2>
+        <p>{{exp_texto}}</p>
+        <ul class="tecnicas">
+          <li>{{exp_t1}}</li><li>{{exp_t2}}</li><li>{{exp_t3}}</li><li>{{exp_t4}}</li>
+        </ul>
+        <button type="button" class="botao botao--linha exp-pausa" aria-pressed="false" data-pausar="{{exp_pausar}}" data-retomar="{{exp_retomar}}">{{exp_pausar}}</button>
+      </div>
+      <figure class="peca revelar">
+        <canvas class="peca-canvas" role="img" aria-label="{{exp_canvas}}"></canvas>
+        <figcaption class="peca-dica" aria-hidden="true">{{exp_dica}}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ═══ 05 · PROCESSO (linha que se preenche com a rolagem) ═══════════ -->
+  <section id="processo" class="secao" aria-labelledby="t-processo">
+    <div class="arte arte--esquerda arte--svg" aria-hidden="true">{{svg_processo}}</div>
+    <div class="secao-grade secao-grade--direita">
+      <div class="painel revelar">
+        <span class="rotulo">05 <b>/</b> {{nav_processo}}</span>
+        <h2 id="t-processo">{{processo_titulo}}</h2>
+        <ol class="passos">
+          <li><strong>{{e1_titulo}}</strong><span>{{e1_texto}}</span></li>
+          <li><strong>{{e2_titulo}}</strong><span>{{e2_texto}}</span></li>
+          <li><strong>{{e3_titulo}}</strong><span>{{e3_texto}}</span></li>
+          <li><strong>{{e4_titulo}}</strong><span>{{e4_texto}}</span></li>
+          <li><strong>{{e5_titulo}}</strong><span>{{e5_texto}}</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 06 · POR QUE A VIBRAS (lista tipográfica) ═══════════════════════ -->
+  <section id="porque" class="secao secao--larga" aria-labelledby="t-porque">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">06 <b>/</b> {{porque_rotulo}}</span>
+      <h2 id="t-porque">{{porque_titulo}}</h2>
+    </div>
+    <!-- Acordeão: o visitante escolhe abrir cada descrição (um por vez). Duas colunas
+         independentes para que abrir um item não desloque a outra coluna. -->
+    <div class="painel diferenciais revelar">
+      <ul class="dif-col">
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b1" aria-expanded="false" aria-controls="dif-1"><span class="dif-n" aria-hidden="true">01</span><span class="dif-t">{{d1}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-1" role="region" aria-labelledby="dif-b1"><div><p>{{d1_texto}}</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b2" aria-expanded="false" aria-controls="dif-2"><span class="dif-n" aria-hidden="true">02</span><span class="dif-t">{{d2}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-2" role="region" aria-labelledby="dif-b2"><div><p>{{d2_texto}}</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b3" aria-expanded="false" aria-controls="dif-3"><span class="dif-n" aria-hidden="true">03</span><span class="dif-t">{{d3}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-3" role="region" aria-labelledby="dif-b3"><div><p>{{d3_texto}}</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b4" aria-expanded="false" aria-controls="dif-4"><span class="dif-n" aria-hidden="true">04</span><span class="dif-t">{{d4}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-4" role="region" aria-labelledby="dif-b4"><div><p>{{d4_texto}}</p></div></div></li>
+      </ul>
+      <ul class="dif-col">
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b5" aria-expanded="false" aria-controls="dif-5"><span class="dif-n" aria-hidden="true">05</span><span class="dif-t">{{d5}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-5" role="region" aria-labelledby="dif-b5"><div><p>{{d5_texto}}</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b6" aria-expanded="false" aria-controls="dif-6"><span class="dif-n" aria-hidden="true">06</span><span class="dif-t">{{d6}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-6" role="region" aria-labelledby="dif-b6"><div><p>{{d6_texto}}</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b7" aria-expanded="false" aria-controls="dif-7"><span class="dif-n" aria-hidden="true">07</span><span class="dif-t">{{d7}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-7" role="region" aria-labelledby="dif-b7"><div><p>{{d7_texto}}</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b8" aria-expanded="false" aria-controls="dif-8"><span class="dif-n" aria-hidden="true">08</span><span class="dif-t">{{d8}}</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-8" role="region" aria-labelledby="dif-b8"><div><p>{{d8_texto}}</p></div></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══ 07 · VAMOS TRABALHAR JUNTOS (Instagram + formulário curto) ════ -->
+  <section id="contato" class="secao secao--contato" aria-labelledby="t-contato">
+    <div class="arte arte--fundo arte--suave arte--svg" aria-hidden="true">{{svg_contato}}</div>
+    <div class="painel painel--form revelar">
+      <span class="rotulo">07 <b>/</b> {{nav_contato}}</span>
+      <h2 id="t-contato">{{contato_titulo}}</h2>
+      <p>{{contato_texto}}</p>
+      <a class="botao botao--instagram" href="{{instagram_url}}" target="_blank" rel="noopener" data-instagram>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+        {{contato_instagram}}
+      </a>
+      <p class="ou"><span>{{contato_ou}}</span></p>
+      <form class="form" novalidate
+        data-validar="{{form_validar}}" data-enviando="{{form_enviando}}" data-ok="{{form_ok}}"
+        data-falha="{{form_falha}}" data-config="{{form_config}}" data-assunto="{{form_assunto}}">
+        <div class="campo">
+          <label for="f-nome">{{form_nome}}</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-email">{{form_email}}</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-msg">{{form_msg}}</label>
+          <textarea id="f-msg" name="mensagem" rows="3" required></textarea>
+        </div>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="botao botao--linha campo--inteiro">{{form_enviar}} <span class="seta" aria-hidden="true">→</span></button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══ RODAPÉ ═══════════════════════════════════════════════════════════ -->
+<footer class="rodape">
+  <div class="painel rodape-painel">
+    <div class="rodape-marca">
+      <img src="{{raiz}}assets/marca/v-simbolo.png" alt="" width="44" height="40" loading="lazy">
+      <div>
+        <span class="marca-texto"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
+        <span class="rodape-slogan" lang="en">Where vision meets design.</span>
+      </div>
+    </div>
+    <p class="rodape-info">{{rodape_info}}</p>
+    <div class="rodape-links">
+      <a href="{{instagram_url}}" target="_blank" rel="noopener" data-instagram>Instagram</a>
+      <div class="idiomas" role="group" aria-label="{{idioma_rotulo}}">{{seletor_idiomas}}</div>
+    </div>
+    <p class="rodape-copy">© <span data-ano>2026</span> VIBRAS Creative · {{rodape_direitos}}</p>
+  </div>
+</footer>
+
+<!-- ═══ VISOR: projeto conceitual em tela cheia (aberto por "Ver projeto") ═ -->
+<dialog class="visor" aria-labelledby="visor-titulo">
+  <div class="visor-topo">
+    <span class="selo">{{selo_conceitual}}</span>
+    <h3 id="visor-titulo"></h3>
+    <span class="visor-dica">{{visor_dica}}</span>
+    <button type="button" class="visor-fechar" aria-label="{{visor_fechar}}"><span aria-hidden="true">×</span></button>
+  </div>
+  <div class="visor-progresso" aria-hidden="true"><span></span></div>
+  <div class="visor-palco"></div>
+</dialog>
+
+<script src="{{raiz}}config.js"></script>
+<script src="{{raiz}}app.js" defer></script>
+</body>
+</html>

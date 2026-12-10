@@ -1,0 +1,18 @@
+{
+  "_leia": "Configuração única do site. Depois de editar, rode: python src/build.py",
+  "nome": "VIBRAS Creative",
+  "base_url": "",
+  "_base_url": "Domínio final, ex.: https://www.seudominio.com (sem barra no fim). Ativa canonical, hreflang, sitemap e og:image absolutos.",
+  "instagram": "",
+  "_instagram": "PENDENTE: link do perfil profissional, ex.: https://www.instagram.com/usuario/",
+  "contato": {
+    "email": "",
+    "_email": "PENDENTE: e-mail que recebe o formulário (via FormSubmit). Não inventar.",
+    "web3formsChave": "",
+    "_web3formsChave": "Opcional: chave pública do Web3Forms; se preenchida, substitui o FormSubmit."
+  },
+  "idiomas": [
+    { "codigo": "pt", "lang": "pt-BR", "og_locale": "pt_BR", "rotulo": "PT", "nome": "Português", "caminho": "" },
+    { "codigo": "en", "lang": "en", "og_locale": "en_US", "rotulo": "EN", "nome": "English", "caminho": "en/" }
+  ]
+}

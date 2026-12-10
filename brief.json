@@ -1,0 +1,83 @@
+{
+  "nome": "VIBRAS Creative",
+  "slug": "vibra-creative",
+  "slogan": "Where vision meets design.",
+  "negocio": "Estúdio criativo: sites profissionais, experiências digitais cinematográficas e soluções digitais estratégicas. Atendimento 100% online.",
+  "publico": "Empresas e profissionais de serviços no Brasil e no exterior: clínicas de estética, salões e barbearias, arquitetos e designers de interiores, mobiliário, saúde e bem-estar, consultores e autônomos, PMEs.",
+  "identidade": {
+    "cores": {
+      "fundo": "#080808",
+      "texto": "#F5F3EF",
+      "acento": "#E9D4BE",
+      "secundaria": "#8C8C8C"
+    },
+    "fontes": {
+      "titulo": "Instrument Serif",
+      "texto": "Manrope"
+    },
+    "clima": [
+      "sofisticado",
+      "editorial",
+      "cinematográfico",
+      "minimalista",
+      "internacional"
+    ],
+    "tema": "escuro"
+  },
+  "logo": "site/assets/marca/v-simbolo.png (V do arquivo '01. logo', recortado e recolorido para #E9D4BE) + assinatura tipográfica 'VIBRAS Creative'",
+  "copy": {
+    "frase_abertura": "Where vision meets design.",
+    "subtitulo": "Transformamos negócios em experiências digitais que conectam, impressionam e convertem.",
+    "diferenciais": [
+      "Desenvolvimento personalizado",
+      "Direção artística individualizada",
+      "Design cinematográfico",
+      "Experiência de navegação intuitiva",
+      "Estratégias voltadas à conversão",
+      "Responsividade completa",
+      "Atendimento nacional e internacional",
+      "Aplicação estratégica de inteligência artificial"
+    ],
+    "textos_prontos": "Sites personalizados considerando identidade, objetivos, público e necessidades de cada empresa.",
+    "depoimentos_reais": []
+  },
+  "referencias": [
+    "marcas premium",
+    "estúdios editoriais internacionais",
+    "experiências digitais cinematográficas (sem copiar)"
+  ],
+  "whatsapp": null,
+  "instagram": "PENDENTE — solicitar link antes da publicação",
+  "email_contato": "PENDENTE — não inventar",
+  "idiomas": [
+    "pt-BR",
+    "en"
+  ],
+  "secoes": [
+    "hero",
+    "about",
+    "services",
+    "work (projetos conceituais identificados)",
+    "digital experience",
+    "process",
+    "why vibra",
+    "let's work together",
+    "footer"
+  ],
+  "restricoes": [
+    "sem preços/pacotes",
+    "sem chatbot",
+    "sem pop-up",
+    "formulário curto",
+    "sem depoimentos/estatísticas inventados",
+    "sem promessa de resultado",
+    "não publicar sem autorização",
+    "orçamento OpenRouter máx. US$ 1,00"
+  ],
+  "conceito": "A linha que vira forma: o fio de luz champagne traça a curva do V, se desdobra numa grade e se assenta numa página.",
+  "modelos": {
+    "video": "nenhum (abertura em canvas)",
+    "imagem": "nenhum"
+  },
+  "custo_openrouter_usd": 0
+}

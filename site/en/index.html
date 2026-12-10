@@ -1,0 +1,474 @@
+<!doctype html>
+<!--
+  VIBRAS Creative · página gerada por src/build.py a partir de src/pagina.html + src/locales/en.json
+  Não edite este arquivo dentro de /site: edite a fonte e rode `python src/build.py`.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>VIBRAS Creative · Websites and cinematic digital experiences</title>
+  <meta name="description" content="Creative studio building professional websites and cinematic digital experiences for service businesses. Working online with clients in Brazil and worldwide.">
+  <!-- canonical e hreflang: defina base_url em src/site.json e rode o build -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VIBRAS Creative">
+  <meta property="og:title" content="VIBRAS Creative · Websites and cinematic digital experiences">
+  <meta property="og:description" content="Creative studio building professional websites and cinematic digital experiences for service businesses. Working online with clients in Brazil and worldwide.">
+  <meta property="og:image" content="../assets/marca/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#080808">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="../assets/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="../assets/marca/icone-512.png" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="../assets/marca/icone-180.png">
+  <link rel="preload" href="../assets/fontes/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fontes/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/marca/v-simbolo.png" as="image">
+  <link rel="stylesheet" href="../estilo.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "VIBRAS Creative", "slogan": "Where vision meets design.", "description": "Creative studio building professional websites and cinematic digital experiences for service businesses. Working online with clients in Brazil and worldwide.", "inLanguage": "en", "knowsLanguage": ["pt-BR", "en"], "areaServed": "Worldwide"}</script>
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<!-- ═══ TOPO ═══════════════════════════════════════════════════════════ -->
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="VIBRAS Creative, home">
+    <img src="../assets/marca/v-simbolo.png" alt="" class="marca-v" width="38" height="35">
+    <span class="marca-texto"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
+  </a>
+
+  <nav class="menu" id="menu" aria-label="Site sections">
+    <a href="#estudio">Studio</a>
+    <a href="#servicos">Services</a>
+    <a href="#projetos">Work</a>
+    <a href="#processo">Process</a>
+    <a href="#contato" class="menu-cta">Contact</a>
+  </nav>
+
+  <div class="topo-direita">
+    <div class="idiomas" role="group" aria-label="Language"><a href="../" hreflang="pt-BR" lang="pt-BR" title="Português" data-idioma>PT</a><a href="../en/" hreflang="en" lang="en" title="English" data-idioma aria-current="true">EN</a></div>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" data-abrir="Open menu" data-fechar="Close menu">
+      <span class="sr">Open menu</span><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ═══ 00 · ABERTURA ════════════════════════════════════════════════
+       Desenhada ao vivo em <canvas> (app.js → Abertura). A rolagem conduz:
+       0–0.33 o fio de luz traça a curva do V · 0.33–0.66 a curva vira grade
+       · 0.66–1 a grade se assenta numa página. Cada .momento aparece na sua faixa. -->
+  <section id="inicio" class="cine" style="--altura: 440vh" aria-label="Opening">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-vinheta" aria-hidden="true"></div>
+
+      <div class="momento momento--1" data-de="0" data-ate="0.3">
+        <div class="hero-texto">
+          <h1 class="titulo-abertura" lang="en">Where vision <br>meets <em>design.</em></h1>
+          <p class="apoio">We turn businesses into digital experiences that connect, impress and convert.</p>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.36" data-ate="0.64">
+        <div class="hero-texto">
+          <p class="destaque">Every site is designed around the identity, goals and audience of the business it represents.</p>
+        </div>
+      </div>
+      <div class="momento momento--centro" data-de="0.72" data-ate="1">
+        <div class="hero-texto">
+          <p class="destaque">Your next website starts with a conversation.</p>
+          <a href="#contato" class="botao">Start a project <span class="seta" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="cine-dica" aria-hidden="true"><span></span>scroll</div>
+    </div>
+  </section>
+
+  <!-- ═══ 01 · ESTÚDIO (arte à direita) ═════════════════════════════════
+       Os fios da arte se curvam e se abrem com a rolagem (app.js → bloco 4b);
+       a linha "Pensado para" gira pelos nichos atendidos (app.js → bloco 4c). -->
+  <section id="estudio" class="secao" aria-labelledby="t-estudio">
+    <div class="arte arte--direita arte--svg arte--viva" aria-hidden="true"><svg viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice"  fill="none" stroke="#E9D4BE" stroke-linecap="round"><path class="fio" pathLength="1" d="M40.0 640.0 C330.0 720.0 430.0 170.0 800.0 110.0" stroke-opacity="0.08" style="--i:0" stroke-width="0.8"/><path class="fio" pathLength="1" d="M41.4 646.7 C328.1 718.6 431.4 175.2 800.0 119.0" stroke-opacity="0.08" style="--i:1" stroke-width="0.8"/><path class="fio" pathLength="1" d="M42.9 653.3 C326.2 717.1 432.9 180.5 800.0 128.1" stroke-opacity="0.08" style="--i:2" stroke-width="0.8"/><path class="fio" pathLength="1" d="M44.3 660.0 C324.3 715.7 434.3 185.7 800.0 137.1" stroke-opacity="0.09" style="--i:3" stroke-width="0.8"/><path class="fio" pathLength="1" d="M45.7 666.7 C322.4 714.3 435.7 191.0 800.0 146.2" stroke-opacity="0.10" style="--i:4" stroke-width="0.8"/><path class="fio" pathLength="1" d="M47.1 673.3 C320.5 712.9 437.1 196.2 800.0 155.2" stroke-opacity="0.13" style="--i:5" stroke-width="0.8"/><path class="fio" pathLength="1" d="M48.6 680.0 C318.6 711.4 438.6 201.4 800.0 164.3" stroke-opacity="0.19" style="--i:6" stroke-width="0.8"/><path class="fio" pathLength="1" d="M50.0 686.7 C316.7 710.0 440.0 206.7 800.0 173.3" stroke-opacity="0.28" style="--i:7" stroke-width="0.8"/><path class="fio" pathLength="1" d="M51.4 693.3 C314.8 708.6 441.4 211.9 800.0 182.4" stroke-opacity="0.39" style="--i:8" stroke-width="0.8"/><path class="fio" pathLength="1" d="M52.9 700.0 C312.9 707.1 442.9 217.1 800.0 191.4" stroke-opacity="0.50" style="--i:9" stroke-width="0.8"/><path class="fio" pathLength="1" d="M54.3 706.7 C311.0 705.7 444.3 222.4 800.0 200.5" stroke-opacity="0.57" style="--i:10" stroke-width="1.4"/><path class="fio" pathLength="1" d="M55.7 713.3 C309.0 704.3 445.7 227.6 800.0 209.5" stroke-opacity="0.57" style="--i:11" stroke-width="1.4"/><path class="fio" pathLength="1" d="M57.1 720.0 C307.1 702.9 447.1 232.9 800.0 218.6" stroke-opacity="0.50" style="--i:12" stroke-width="0.8"/><path class="fio" pathLength="1" d="M58.6 726.7 C305.2 701.4 448.6 238.1 800.0 227.6" stroke-opacity="0.39" style="--i:13" stroke-width="0.8"/><path class="fio" pathLength="1" d="M60.0 733.3 C303.3 700.0 450.0 243.3 800.0 236.7" stroke-opacity="0.28" style="--i:14" stroke-width="0.8"/><path class="fio" pathLength="1" d="M61.4 740.0 C301.4 698.6 451.4 248.6 800.0 245.7" stroke-opacity="0.19" style="--i:15" stroke-width="0.8"/><path class="fio" pathLength="1" d="M62.9 746.7 C299.5 697.1 452.9 253.8 800.0 254.8" stroke-opacity="0.13" style="--i:16" stroke-width="0.8"/><path class="fio" pathLength="1" d="M64.3 753.3 C297.6 695.7 454.3 259.0 800.0 263.8" stroke-opacity="0.10" style="--i:17" stroke-width="0.8"/><path class="fio" pathLength="1" d="M65.7 760.0 C295.7 694.3 455.7 264.3 800.0 272.9" stroke-opacity="0.09" style="--i:18" stroke-width="0.8"/><path class="fio" pathLength="1" d="M67.1 766.7 C293.8 692.9 457.1 269.5 800.0 281.9" stroke-opacity="0.08" style="--i:19" stroke-width="0.8"/><path class="fio" pathLength="1" d="M68.6 773.3 C291.9 691.4 458.6 274.8 800.0 291.0" stroke-opacity="0.08" style="--i:20" stroke-width="0.8"/><path class="fio" pathLength="1" d="M70.0 780.0 C290.0 690.0 460.0 280.0 800.0 300.0" stroke-opacity="0.08" style="--i:21" stroke-width="0.8"/></svg></div>
+    <div class="secao-grade">
+      <div class="painel revelar">
+        <span class="rotulo">01 <b>/</b> Studio</span>
+        <h2 id="t-estudio">A digital design studio for businesses that sell services.</h2>
+        <p class="lead">We translate each business's identity into digital experiences that express its essence, strengthen its authority and open new opportunities.</p>
+        <p class="nichos" aria-hidden="true"><span class="nichos-pre">Designed for</span><span class="nichos-giro" data-itens="aesthetic clinics|beauty salons|barbershops|architects|interior designers|furniture brands|health and wellness professionals|consultants|small and mid-sized companies"></span></p>
+        <p>We work with aesthetic clinics, beauty salons and barbershops, architects and interior designers, furniture brands, health and wellness professionals, consultants and small to mid-sized companies. Everything happens online, for clients in Brazil and abroad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ O NOME · o significado de cada letra de VIBRAS ═════════════════
+       Interlúdio sem número entre Estúdio e Serviços. As letras entram em sequência;
+       no computador ficam em 6 colunas, no celular viram uma lista (letra + texto).
+       Palavras em inglês (origem da sigla); no PT a tradução aparece ao lado. -->
+  <section id="nome" class="secao sigla" aria-labelledby="t-nome">
+    <div class="sigla-cabecalho revelar">
+      <span class="rotulo">The name</span>
+      <h2 id="t-nome">What VIBRAS stands for</h2>
+    </div>
+    <ol class="sigla-lista">
+      <li class="sigla-item revelar" style="--d:0">
+        <span class="sigla-letra" aria-hidden="true">V</span>
+        <h3 class="sigla-palavra">Vision<span class="sigla-trad"></span></h3>
+        <p>Turning ideas into digital experiences.</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:1">
+        <span class="sigla-letra" aria-hidden="true">I</span>
+        <h3 class="sigla-palavra">Innovation<span class="sigla-trad"></span></h3>
+        <p>Developing modern, distinctive solutions.</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:2">
+        <span class="sigla-letra" aria-hidden="true">B</span>
+        <h3 class="sigla-palavra">Branding<span class="sigla-trad"></span></h3>
+        <p>Highlighting each business's personality and positioning.</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:3">
+        <span class="sigla-letra" aria-hidden="true">R</span>
+        <h3 class="sigla-palavra">Responsiveness<span class="sigla-trad"></span></h3>
+        <p>Building websites that adapt to phones, tablets and computers.</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:4">
+        <span class="sigla-letra" aria-hidden="true">A</span>
+        <h3 class="sigla-palavra">Aesthetics<span class="sigla-trad"></span></h3>
+        <p>Bringing together beauty, sophistication and functionality.</p>
+      </li>
+      <li class="sigla-item revelar" style="--d:5">
+        <span class="sigla-letra" aria-hidden="true">S</span>
+        <h3 class="sigla-palavra">Strategy<span class="sigla-trad"></span></h3>
+        <p>Building websites aligned with each client's business goals.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ═══ 02 · SERVIÇOS (arte de fundo + lista editorial) ═══════════════
+       Cada cartão entra em sequência; o desenho em linha se traça quando o cartão
+       está no centro da tela (celular) ou sob o cursor (computador). -->
+  <section id="servicos" class="secao secao--larga" aria-labelledby="t-servicos">
+    <div class="arte arte--fundo arte--svg" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"  fill="none" stroke="#E9D4BE" stroke-linecap="round"><line x1="80" y1="0" x2="80" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="200" y1="0" x2="200" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="320" y1="0" x2="320" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="440" y1="0" x2="440" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="560" y1="0" x2="560" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="680" y1="0" x2="680" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="800" y1="0" x2="800" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="920" y1="0" x2="920" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="1040" y1="0" x2="1040" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="1160" y1="0" x2="1160" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="1280" y1="0" x2="1280" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="1400" y1="0" x2="1400" y2="900" stroke-opacity=".07" stroke-width="1"/><line x1="1520" y1="0" x2="1520" y2="900" stroke-opacity=".07" stroke-width="1"/><path class="fio" pathLength="1" d="M-40 860 A900 900 0 0 1 1640 300" stroke-opacity=".35" stroke-width="1.2"/><path class="fio" pathLength="1" style="--i:4" d="M-40 900 A980 980 0 0 1 1640 360" stroke-opacity=".14" stroke-width="1"/></svg></div>
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">02 <b>/</b> Services</span>
+      <h2 id="t-servicos">From concept to code, under one roof.</h2>
+    </div>
+    <ol class="servicos">
+      <li class="painel servico revelar" style="--d:0">
+        <span class="servico-n" aria-hidden="true">i.</span>
+        <h3>Custom professional websites</h3>
+        <p>Structure, copy and design built around your service, with technical SEO, fast loading and comfortable reading on any screen.</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><rect class="traco" pathLength="1" x="5" y="9" width="38" height="30" rx="3"/><path class="traco" pathLength="1" d="M5 16h38"/><path class="traco" pathLength="1" d="M11 24h16M11 30h10"/></svg>
+      </li>
+      <li class="painel servico revelar" style="--d:1">
+        <span class="servico-n" aria-hidden="true">ii.</span>
+        <h3>Cinematic experiences</h3>
+        <p>Motion-led openings, guided scrolling and transitions that present the brand without getting in the way.</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><rect class="traco" pathLength="1" x="6" y="10" width="36" height="28" rx="2"/><path class="traco" pathLength="1" d="M12 10v28M36 10v28"/><path class="traco" pathLength="1" d="M21 19l8 5-8 5z"/></svg>
+      </li>
+      <li class="painel servico revelar" style="--d:2">
+        <span class="servico-n" aria-hidden="true">iii.</span>
+        <h3>Art direction</h3>
+        <p>Palette, typography, imagery and pacing defined for each project, starting from the identity your brand already has.</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><path class="traco" pathLength="1" d="M8 36C16 10 32 38 40 12"/><path class="traco" pathLength="1" d="M8 36L18 22M40 12L30 26"/><circle class="traco" pathLength="1" cx="18" cy="22" r="2.2"/><circle class="traco" pathLength="1" cx="30" cy="26" r="2.2"/></svg>
+      </li>
+      <li class="painel servico revelar" style="--d:3">
+        <span class="servico-n" aria-hidden="true">iv.</span>
+        <h3>Applied artificial intelligence</h3>
+        <p>We use AI where it speeds the work up, such as supporting imagery and copy drafts, always curated by our art direction.</p>
+        <svg class="servico-icone" viewBox="0 0 48 48" aria-hidden="true"><circle class="traco" pathLength="1" cx="24" cy="12" r="4"/><circle class="traco" pathLength="1" cx="11" cy="34" r="4"/><circle class="traco" pathLength="1" cx="37" cy="34" r="4"/><path class="traco" pathLength="1" d="M22 16l-9 14M26 16l9 14M15 34h18"/></svg>
+      </li>
+    </ol>
+    <p class="painel nota revelar">Every proposal is prepared for your project. We don't sell ready-made packages.</p>
+  </section>
+
+  <!-- ═══ 03 · PROJETOS CONCEITUAIS (galeria horizontal conduzida pela rolagem) ═
+       No desktop a seção "prende" e a rolagem vertical anda o trilho na horizontal.
+       No celular/tablet vira carrossel nativo com arraste (scroll-snap).
+       O mini-site que chega ao centro "toca": rola sozinho por dentro (3 telas)
+       e ganha a animação do seu nicho. "Ver projeto" abre em tela cheia (<dialog>),
+       onde cada mini-site tem rolagem própria: elementos entram ao rolar e a
+       animação do nicho é comandada pela rolagem (app.js → bloco 5, visor). -->
+  <section id="projetos" class="projetos" aria-labelledby="t-projetos">
+    <div class="projetos-palco">
+      <div class="painel projetos-cabecalho revelar">
+        <span class="rotulo">03 <b>/</b> Work</span>
+        <h2 id="t-projetos">Concept projects</h2>
+        <p>Studies created by VIBRAS to show how we approach each industry. The brands are fictional and do not represent clients.</p>
+      </div>
+      <div class="trilho" tabindex="0" aria-label="Concept project gallery. Use the arrow keys or drag to browse.">
+
+        <article class="projeto" aria-labelledby="p1-nome">
+          <div class="tela m-calma" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>maisoncalma</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>Maison Calma</b><span>Home · About · Contact</span></div>
+                <div class="mk-hero">
+                  <div><p class="mk-titulo">Care you can see up close.</p><span class="mk-botao">Book a consultation</span></div>
+                  <div class="mk-arte"><i></i></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">Treatments</p>
+                <div class="mk-cards"><div><i></i><b>Facial cleansing</b></div><div><i></i><b>Rejuvenation</b></div><div><i></i><b>Wellness</b></div></div>
+              </div>
+              <div class="mk-tela mk-duas">
+                <div><p class="mk-sub">The space</p><p class="mk-frase">Natural light, quiet and time to take care of yourself.</p></div>
+                <div class="mk-cena"><i class="c-janela"></i><i class="c-luz"></i><i class="c-banco"></i><i class="c-vaso"></i></div>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-sub">Pick a day for your consultation</p>
+                <div class="mk-dias"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <span class="mk-botao">Book a consultation</span>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">Concept project</span><button type="button" class="ver" data-ver>View project <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p1-nome">Maison Calma</h3>
+            <p><strong>Aesthetic clinic</strong> · Sand tones, a delicate serif and booking up front.</p>
+          </div>
+        </article>
+
+        <article class="projeto" aria-labelledby="p2-nome">
+          <div class="tela m-traco" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>tracoarquitetura</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>TRAÇO</b><span>Home · About · Contact</span></div>
+                <div class="mk-hero">
+                  <p class="mk-titulo">Spaces that breathe.</p>
+                  <div class="mk-arte"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">Work</p>
+                <div class="mk-galeria"><figure><i></i><figcaption>Casa Ipê</figcaption></figure><figure><i></i><figcaption>Loft Centro</figcaption></figure><figure><i></i><figcaption>Estúdio Alto</figcaption></figure></div>
+              </div>
+              <div class="mk-tela mk-duas">
+                <div><p class="mk-sub">Process</p><ol class="mk-passos"><li>Sketch</li><li>Design</li><li>Build</li></ol></div>
+                <svg class="mk-planta" viewBox="0 0 200 140"><path pathLength="1" style="--o:0" d="M10 10H190V130H10Z"/><path pathLength="1" style="--o:1" d="M90 10V62M90 88V130"/><path pathLength="1" style="--o:2" d="M10 70H56M82 70H190"/><path pathLength="1" style="--o:3" d="M56 70Q56 46 80 46"/><path pathLength="1" style="--o:4" d="M90 62Q114 62 114 86"/><path pathLength="1" style="--o:5" d="M28 127H72M28 133H72"/><path pathLength="1" style="--o:6" d="M122 92H170V118H122Z"/><circle pathLength="1" style="--o:7" cx="46" cy="40" r="13"/></svg>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-titulo">Let's design your space.</p>
+                <p class="mk-linha">Residential · Commercial · Interiors</p>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">Concept project</span><button type="button" class="ver" data-ver>View project <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p2-nome">Traço Arquitetura</h3>
+            <p><strong>Architecture & interiors</strong> · A strict grid, generous white space and the work as the hero.</p>
+          </div>
+        </article>
+
+        <article class="projeto" aria-labelledby="p3-nome">
+          <div class="tela m-navalha" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>navalhaeco</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>Navalha &amp; Co.</b><span>Home · About · Contact</span></div>
+                <div class="mk-hero">
+                  <div class="mk-arte"><i></i></div>
+                  <div><p class="mk-titulo">Cut, shave and time for yourself.</p><span class="mk-botao">Book a chair</span></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">Services</p>
+                <ul class="mk-lista"><li><b>Haircut</b><span>40 min</span></li><li><b>Beard</b><span>30 min</span></li><li><b>Cut + beard</b><span>70 min</span></li></ul>
+              </div>
+              <div class="mk-tela mk-duas">
+                <div class="mk-cadeira"><i class="b-encosto"></i><i class="b-braco"></i><i class="b-assento"></i><i class="b-base"></i><i class="b-pe"></i></div>
+                <div><p class="mk-sub">The house</p><p class="mk-frase">Leather chairs, hot towels and good conversation.</p></div>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-sub">Pick a time</p>
+                <div class="mk-horas"><span>10:00</span><span class="on">11:30</span><span>14:00</span><span>16:30</span></div>
+                <span class="mk-botao">Book a chair</span>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">Concept project</span><button type="button" class="ver" data-ver>View project <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p3-nome">Navalha &amp; Co.</h3>
+            <p><strong>Barbershop</strong> · Deep green, brass and booking in two taps.</p>
+          </div>
+        </article>
+
+        <article class="projeto" aria-labelledby="p4-nome">
+          <div class="tela m-nogal" aria-hidden="true">
+            <div class="tela-barra"><i></i><i></i><i></i><span>ateliernogal</span></div>
+            <div class="tela-corpo"><div class="mk-pagina">
+              <div class="mk-tela">
+                <div class="mk-nav"><b>Atelier Nogal</b><span>Home · About · Contact</span></div>
+                <div class="mk-hero">
+                  <p class="mk-titulo">Pieces made to last generations.</p>
+                  <div class="mk-arte"><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">Collection</p>
+                <div class="mk-colecao"><figure><i class="f-cadeira"></i><figcaption>Cadeira Aro</figcaption></figure><figure><i class="f-mesa"></i><figcaption>Mesa Raiz</figcaption></figure><figure><i class="f-luz"></i><figcaption>Luminária Fio</figcaption></figure></div>
+              </div>
+              <div class="mk-tela">
+                <p class="mk-sub">The workshop</p>
+                <p class="mk-frase">Fine woods worked by hand, piece by piece.</p>
+                <div class="mk-amostras"><figure><i></i><figcaption>Walnut</figcaption></figure><figure><i></i><figcaption>Freijó</figcaption></figure><figure><i></i><figcaption>Oak</figcaption></figure></div>
+              </div>
+              <div class="mk-tela mk-centro">
+                <p class="mk-titulo">Every piece is made to order.</p>
+                <span class="mk-botao">Request a quote</span>
+              </div>
+            </div></div>
+          </div>
+          <div class="painel projeto-legenda">
+            <div class="legenda-topo"><span class="selo">Concept project</span><button type="button" class="ver" data-ver>View project <span aria-hidden="true">↗</span></button></div>
+            <h3 id="p4-nome">Atelier Nogal</h3>
+            <p><strong>Designer furniture</strong> · Wood, curves and product pages that sell through detail.</p>
+          </div>
+        </article>
+
+      </div>
+      <div class="projetos-progresso" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ═══ 04 · EXPERIÊNCIA DIGITAL (peça interativa em canvas) ══════════ -->
+  <section id="experiencia" class="secao experiencia" aria-labelledby="t-experiencia">
+    <div class="experiencia-grade">
+      <div class="painel revelar">
+        <span class="rotulo">04 <b>/</b> Digital experience</span>
+        <h2 id="t-experiencia">Motion with purpose.</h2>
+        <p>Depth, light and touch response, used to guide the eye rather than distract it. Hover over the piece or touch it.</p>
+        <ul class="tecnicas">
+          <li>Guided scrolling</li><li>Layered depth</li><li>Micro-interactions</li><li>Section transitions</li>
+        </ul>
+        <button type="button" class="botao botao--linha exp-pausa" aria-pressed="false" data-pausar="Pause animation" data-retomar="Resume animation">Pause animation</button>
+      </div>
+      <figure class="peca revelar">
+        <canvas class="peca-canvas" role="img" aria-label="Interactive piece: champagne threads of light curving in layers and responding to the cursor or touch."></canvas>
+        <figcaption class="peca-dica" aria-hidden="true">Hover or touch</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ═══ 05 · PROCESSO (linha que se preenche com a rolagem) ═══════════ -->
+  <section id="processo" class="secao" aria-labelledby="t-processo">
+    <div class="arte arte--esquerda arte--svg" aria-hidden="true"><svg viewBox="0 0 800 840" preserveAspectRatio="xMidYMid slice"  fill="none" stroke="#E9D4BE" stroke-linecap="round"><circle class="fio" pathLength="1" style="--i:0" cx="-20" cy="420" r="110" stroke-opacity="0.42" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:1" cx="-20" cy="420" r="182" stroke-opacity="0.39" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:2" cx="-20" cy="420" r="254" stroke-opacity="0.35" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:3" cx="-20" cy="420" r="326" stroke-opacity="0.31" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:4" cx="-20" cy="420" r="398" stroke-opacity="0.28" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:5" cx="-20" cy="420" r="470" stroke-opacity="0.24" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:6" cx="-20" cy="420" r="542" stroke-opacity="0.21" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:7" cx="-20" cy="420" r="614" stroke-opacity="0.17" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:8" cx="-20" cy="420" r="686" stroke-opacity="0.14" stroke-width="1"/><circle class="fio" pathLength="1" style="--i:9" cx="-20" cy="420" r="758" stroke-opacity="0.10" stroke-width="1"/></svg></div>
+    <div class="secao-grade secao-grade--direita">
+      <div class="painel revelar">
+        <span class="rotulo">05 <b>/</b> Process</span>
+        <h2 id="t-processo">How we run every project.</h2>
+        <ol class="passos">
+          <li><strong>Conversation</strong><span>We learn about the business, the audience and what the site needs to achieve.</span></li>
+          <li><strong>Creative direction</strong><span>Concept, palette, typography and references, presented for your approval before production.</span></li>
+          <li><strong>Design</strong><span>Every page designed for desktop, tablet and mobile.</span></li>
+          <li><strong>Development</strong><span>Code, copy, technical SEO and testing across devices.</span></li>
+          <li><strong>Launch</strong><span>A guided launch and direction for future updates.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ 06 · POR QUE A VIBRAS (lista tipográfica) ═══════════════════════ -->
+  <section id="porque" class="secao secao--larga" aria-labelledby="t-porque">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">06 <b>/</b> Strengths</span>
+      <h2 id="t-porque">Why VIBRAS</h2>
+    </div>
+    <!-- Acordeão: o visitante escolhe abrir cada descrição (um por vez). Duas colunas
+         independentes para que abrir um item não desloque a outra coluna. -->
+    <div class="painel diferenciais revelar">
+      <ul class="dif-col">
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b1" aria-expanded="false" aria-controls="dif-1"><span class="dif-n" aria-hidden="true">01</span><span class="dif-t">Custom development</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-1" role="region" aria-labelledby="dif-b1"><div><p>No ready-made templates: structure, pages and features are defined by what your business needs.</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b2" aria-expanded="false" aria-controls="dif-2"><span class="dif-n" aria-hidden="true">02</span><span class="dif-t">Individual art direction</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-2" role="region" aria-labelledby="dif-b2"><div><p>Each project gets its own palette, typography and visual language, built on your brand's identity.</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b3" aria-expanded="false" aria-controls="dif-3"><span class="dif-n" aria-hidden="true">03</span><span class="dif-t">Cinematic design</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-3" role="region" aria-labelledby="dif-b3"><div><p>Motion, light and pacing used to present the brand as a story, without weighing down navigation.</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b4" aria-expanded="false" aria-controls="dif-4"><span class="dif-n" aria-hidden="true">04</span><span class="dif-t">Intuitive navigation</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-4" role="region" aria-labelledby="dif-b4"><div><p>Clear menus, short paths and contact always within reach, so visitors find what they need effortlessly.</p></div></div></li>
+      </ul>
+      <ul class="dif-col">
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b5" aria-expanded="false" aria-controls="dif-5"><span class="dif-n" aria-hidden="true">05</span><span class="dif-t">Conversion-focused strategy</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-5" role="region" aria-labelledby="dif-b5"><div><p>Calls to action, forms and section order designed to turn visits into conversations with clients.</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b6" aria-expanded="false" aria-controls="dif-6"><span class="dif-n" aria-hidden="true">06</span><span class="dif-t">Fully responsive</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-6" role="region" aria-labelledby="dif-b6"><div><p>Your site is designed and tested for desktop, tablet and mobile, with the same care on every screen.</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b7" aria-expanded="false" aria-controls="dif-7"><span class="dif-n" aria-hidden="true">07</span><span class="dif-t">Clients in Brazil and worldwide</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-7" role="region" aria-labelledby="dif-b7"><div><p>Online service in Portuguese and English, for clients in Brazil and abroad.</p></div></div></li>
+        <li class="dif"><h3 class="dif-h"><button type="button" class="dif-botao" id="dif-b8" aria-expanded="false" aria-controls="dif-8"><span class="dif-n" aria-hidden="true">08</span><span class="dif-t">Strategic use of artificial intelligence</span><span class="dif-mais" aria-hidden="true"></span></button></h3><div class="dif-corpo" id="dif-8" role="region" aria-labelledby="dif-b8"><div><p>We use artificial intelligence to speed up steps such as supporting imagery and copy drafts, always curated by our art direction.</p></div></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══ 07 · VAMOS TRABALHAR JUNTOS (Instagram + formulário curto) ════ -->
+  <section id="contato" class="secao secao--contato" aria-labelledby="t-contato">
+    <div class="arte arte--fundo arte--suave arte--svg" aria-hidden="true"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice"  fill="none" stroke="#E9D4BE" stroke-linecap="round"><path class="fio" pathLength="1" style="--i:0" d="M-20 160 C400 160.0 1200 160.0 1620 160" stroke-opacity="0.08" stroke-width="1"/><path class="fio" pathLength="1" style="--i:1" d="M-20 198 C400 183.4 1200 212.6 1620 198" stroke-opacity="0.13" stroke-width="1"/><path class="fio" pathLength="1" style="--i:2" d="M-20 236 C400 207.5 1200 264.5 1620 236" stroke-opacity="0.17" stroke-width="1"/><path class="fio" pathLength="1" style="--i:3" d="M-20 274 C400 232.9 1200 315.1 1620 274" stroke-opacity="0.21" stroke-width="1"/><path class="fio" pathLength="1" style="--i:4" d="M-20 312 C400 260.0 1200 364.0 1620 312" stroke-opacity="0.24" stroke-width="1"/><path class="fio" pathLength="1" style="--i:5" d="M-20 350 C400 289.4 1200 410.6 1620 350" stroke-opacity="0.27" stroke-width="1"/><path class="fio" pathLength="1" style="--i:6" d="M-20 388 C400 321.4 1200 454.6 1620 388" stroke-opacity="0.29" stroke-width="1"/><path class="fio" pathLength="1" style="--i:7" d="M-20 426 C400 356.4 1200 495.6 1620 426" stroke-opacity="0.30" stroke-width="1"/><path class="fio" pathLength="1" style="--i:8" d="M-20 464 C400 394.4 1200 533.6 1620 464" stroke-opacity="0.30" stroke-width="1"/><path class="fio" pathLength="1" style="--i:9" d="M-20 502 C400 435.4 1200 568.6 1620 502" stroke-opacity="0.29" stroke-width="1"/><path class="fio" pathLength="1" style="--i:10" d="M-20 540 C400 479.4 1200 600.6 1620 540" stroke-opacity="0.27" stroke-width="1"/><path class="fio" pathLength="1" style="--i:11" d="M-20 578 C400 526.0 1200 630.0 1620 578" stroke-opacity="0.24" stroke-width="1"/><path class="fio" pathLength="1" style="--i:12" d="M-20 616 C400 574.9 1200 657.1 1620 616" stroke-opacity="0.21" stroke-width="1"/><path class="fio" pathLength="1" style="--i:13" d="M-20 654 C400 625.5 1200 682.5 1620 654" stroke-opacity="0.17" stroke-width="1"/><path class="fio" pathLength="1" style="--i:14" d="M-20 692 C400 677.4 1200 706.6 1620 692" stroke-opacity="0.13" stroke-width="1"/><path class="fio" pathLength="1" style="--i:15" d="M-20 730 C400 730.0 1200 730.0 1620 730" stroke-opacity="0.08" stroke-width="1"/></svg></div>
+    <div class="painel painel--form revelar">
+      <span class="rotulo">07 <b>/</b> Contact</span>
+      <h2 id="t-contato">Let's work together.</h2>
+      <p>Tell us what your business does and what you expect from your new website. Every proposal is tailored to your project.</p>
+      <a class="botao botao--instagram" href="#instagram-pendente" target="_blank" rel="noopener" data-instagram>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+        Message us on Instagram
+      </a>
+      <p class="ou"><span>or send a message</span></p>
+      <form class="form" novalidate
+        data-validar="Please check the highlighted fields." data-enviando="Sending…" data-ok="Message received. We'll be in touch soon."
+        data-falha="We couldn't send it right now. Please try again or message us on Instagram." data-config="The form is still being set up. Please message us on Instagram." data-assunto="New contact from the VIBRAS Creative website">
+        <div class="campo">
+          <label for="f-nome">Name</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-msg">About the project</label>
+          <textarea id="f-msg" name="mensagem" rows="3" required></textarea>
+        </div>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="botao botao--linha campo--inteiro">Send message <span class="seta" aria-hidden="true">→</span></button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══ RODAPÉ ═══════════════════════════════════════════════════════════ -->
+<footer class="rodape">
+  <div class="painel rodape-painel">
+    <div class="rodape-marca">
+      <img src="../assets/marca/v-simbolo.png" alt="" width="44" height="40" loading="lazy">
+      <div>
+        <span class="marca-texto"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
+        <span class="rodape-slogan" lang="en">Where vision meets design.</span>
+      </div>
+    </div>
+    <p class="rodape-info">Digital studio · Online · Brazil and worldwide</p>
+    <div class="rodape-links">
+      <a href="#instagram-pendente" target="_blank" rel="noopener" data-instagram>Instagram</a>
+      <div class="idiomas" role="group" aria-label="Language"><a href="../" hreflang="pt-BR" lang="pt-BR" title="Português" data-idioma>PT</a><a href="../en/" hreflang="en" lang="en" title="English" data-idioma aria-current="true">EN</a></div>
+    </div>
+    <p class="rodape-copy">© <span data-ano>2026</span> VIBRAS Creative · All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ═══ VISOR: projeto conceitual em tela cheia (aberto por "Ver projeto") ═ -->
+<dialog class="visor" aria-labelledby="visor-titulo">
+  <div class="visor-topo">
+    <span class="selo">Concept project</span>
+    <h3 id="visor-titulo"></h3>
+    <span class="visor-dica">Scroll to explore</span>
+    <button type="button" class="visor-fechar" aria-label="Close project"><span aria-hidden="true">×</span></button>
+  </div>
+  <div class="visor-progresso" aria-hidden="true"><span></span></div>
+  <div class="visor-palco"></div>
+</dialog>
+
+<script src="../config.js"></script>
+<script src="../app.js" defer></script>
+</body>
+</html>
