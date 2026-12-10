@@ -1,7 +1,7 @@
 {
   "_leia": "Configuração única do site. Depois de editar, rode: python src/build.py",
   "nome": "VIBRAS Creative",
-  "base_url": "",
+  "base_url": "https://vibrascreative.github.io",
   "_base_url": "Domínio final, ex.: https://www.seudominio.com (sem barra no fim). Ativa canonical, hreflang, sitemap e og:image absolutos.",
   "instagram": "",
   "_instagram": "PENDENTE: link do perfil profissional, ex.: https://www.instagram.com/usuario/",

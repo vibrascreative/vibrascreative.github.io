@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://vibrascreative.github.io/sitemap.xml
