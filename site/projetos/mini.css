@@ -321,3 +321,10 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   .foto-faixa img, .foto-retrato img, .calma-arco img, .navalha-hero-arte figure img, .calma-arco .calma-luz { animation: none; }
 }
+
+/* Nogal: sala de jantar no topo; oficina e amostras de madeira no ateliê */
+.nogal-hero-arte figure { position: absolute; inset: 0; margin: 0; border-radius: 24px; overflow: hidden; box-shadow: 0 40px 80px -30px rgb(0 0 0 / .8); }
+.nogal-hero-arte figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: respira 18s ease-in-out infinite alternate; }
+.nogal-atelie-arte { display: grid; gap: 20px; }
+.nogal-atelie-arte .foto-retrato { max-width: none; aspect-ratio: 5 / 4; }
+@media (prefers-reduced-motion: reduce) { .nogal-hero-arte figure img { animation: none; } }
