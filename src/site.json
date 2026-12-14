@@ -3,12 +3,12 @@
   "nome": "VIBRAS Creative",
   "base_url": "https://vibrascreative.github.io",
   "_base_url": "Domínio final, ex.: https://www.seudominio.com (sem barra no fim). Ativa canonical, hreflang, sitemap e og:image absolutos.",
-  "instagram": "",
+  "instagram": "https://www.instagram.com/vibras.creative/",
   "_instagram": "PENDENTE: link do perfil profissional, ex.: https://www.instagram.com/usuario/",
   "whatsapp": "557388018407",
   "_whatsapp": "Número com DDI e DDD, só dígitos (55 + DDD + número). A mensagem inicial de cada idioma fica em src/locales (whatsapp_msg).",
   "contato": {
-    "email": "",
+    "email": "contact.vibrascreative@gmail.com",
     "_email": "PENDENTE: e-mail que recebe o formulário (via FormSubmit). Não inventar.",
     "web3formsChave": "",
     "_web3formsChave": "Opcional: chave pública do Web3Forms; se preenchida, substitui o FormSubmit."
