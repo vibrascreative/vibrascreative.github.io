@@ -689,6 +689,21 @@
     a.addEventListener("click", (e) => { e.preventDefault(); console.info("[VIBRAS] Link do Instagram pendente em src/site.json"); });
   });
 
+  /* ── 9b. WhatsApp flutuante: aparece depois da abertura, some no Contato ── */
+  const zap = document.querySelector(".whats-flutuante");
+  const abertura = document.getElementById("inicio");
+  const contatoSec = document.getElementById("contato");
+  if (zap && !zap.hidden && abertura) {
+    let noContato = false;
+    const atualizarZap = () => {
+      const passou = abertura.getBoundingClientRect().bottom < innerHeight * 0.6;
+      zap.classList.toggle("visivel", passou && !noContato);
+    };
+    if (contatoSec) new IntersectionObserver(([e]) => { noContato = e.isIntersecting; atualizarZap(); }, { threshold: 0.2 }).observe(contatoSec);
+    addEventListener("scroll", atualizarZap, { passive: true });
+    atualizarZap();
+  }
+
   /* ── 10. Formulário curto → e-mail (FormSubmit ou Web3Forms) ─────────── */
   const form = document.querySelector(".form");
   if (form) {

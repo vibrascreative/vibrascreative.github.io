@@ -19,6 +19,7 @@ Para adicionar um idioma (ex.: espanhol):
 Sem dependências além da biblioteca padrão do Python.
 """
 import json
+from urllib.parse import quote
 import math
 import re
 import sys
@@ -98,9 +99,12 @@ def construir():
     base = cfg.get("base_url", "").rstrip("/")
     idiomas = cfg["idiomas"]
     instagram = cfg.get("instagram", "").strip()
+    whatsapp = re.sub(r"\D", "", cfg.get("whatsapp", ""))
     avisos = []
     if not instagram:
         avisos.append("Instagram vazio em src/site.json: botões apontam para #instagram-pendente.")
+    if not whatsapp:
+        avisos.append("WhatsApp vazio em src/site.json: botões do WhatsApp ficam ocultos.")
     if not cfg.get("contato", {}).get("email"):
         avisos.append("E-mail do formulário vazio em src/site.json: o envio fica desativado.")
     if not base:
@@ -148,6 +152,8 @@ def construir():
             jsonld["image"] = og_imagem
         if instagram:
             jsonld["sameAs"] = [instagram]
+        if whatsapp:
+            jsonld["telephone"] = "+" + whatsapp
 
         valores = dict(loc)
         valores.update(artes)
@@ -157,6 +163,13 @@ def construir():
             seletor_idiomas="".join(seletor), seo_links=seo_links, og_imagem=og_imagem,
             jsonld=json.dumps(jsonld, ensure_ascii=False).replace("</", "<\\/"),
             instagram_url=escape(instagram, quote=True) if instagram else "#instagram-pendente",
+            # WhatsApp: a mensagem inicial sai no idioma desta página
+            whatsapp_url=(f"https://wa.me/{whatsapp}?text={quote(loc['whatsapp_msg'])}" if whatsapp else "#"),
+            whatsapp_oculto="" if whatsapp else " hidden",
+            whatsapp_exibir=(f"+{whatsapp[:2]} {whatsapp[2:4]} {whatsapp[4:-4]}-{whatsapp[-4:]}" if whatsapp else ""),
+            # endereços de cada idioma, relativos a esta página (detecção automática de idioma)
+            url_pt=(raiz + idiomas[0]["caminho"]) or "./",
+            url_en=raiz + next(o["caminho"] for o in idiomas if o["codigo"] == "en"),
         )
 
         faltando = set()

@@ -5,6 +5,8 @@
   "_base_url": "Domínio final, ex.: https://www.seudominio.com (sem barra no fim). Ativa canonical, hreflang, sitemap e og:image absolutos.",
   "instagram": "",
   "_instagram": "PENDENTE: link do perfil profissional, ex.: https://www.instagram.com/usuario/",
+  "whatsapp": "557388018407",
+  "_whatsapp": "Número com DDI e DDD, só dígitos (55 + DDD + número). A mensagem inicial de cada idioma fica em src/locales (whatsapp_msg).",
   "contato": {
     "email": "",
     "_email": "PENDENTE: e-mail que recebe o formulário (via FormSubmit). Não inventar.",
@@ -12,7 +14,21 @@
     "_web3formsChave": "Opcional: chave pública do Web3Forms; se preenchida, substitui o FormSubmit."
   },
   "idiomas": [
-    { "codigo": "pt", "lang": "pt-BR", "og_locale": "pt_BR", "rotulo": "PT", "nome": "Português", "caminho": "" },
-    { "codigo": "en", "lang": "en", "og_locale": "en_US", "rotulo": "EN", "nome": "English", "caminho": "en/" }
+    {
+      "codigo": "pt",
+      "lang": "pt-BR",
+      "og_locale": "pt_BR",
+      "rotulo": "PT",
+      "nome": "Português",
+      "caminho": ""
+    },
+    {
+      "codigo": "en",
+      "lang": "en",
+      "og_locale": "en_US",
+      "rotulo": "EN",
+      "nome": "English",
+      "caminho": "en/"
+    }
   ]
 }
