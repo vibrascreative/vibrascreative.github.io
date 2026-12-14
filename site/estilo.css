@@ -54,6 +54,7 @@
 
 /* ── 3. Base ──────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: var(--topo-h); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {

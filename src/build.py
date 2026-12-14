@@ -102,11 +102,11 @@ def construir():
     whatsapp = re.sub(r"\D", "", cfg.get("whatsapp", ""))
     avisos = []
     if not instagram:
-        avisos.append("Instagram vazio em src/site.json: botões apontam para #instagram-pendente.")
+        avisos.append("Instagram vazio em src/site.json: botões do Instagram ficam ocultos.")
     if not whatsapp:
         avisos.append("WhatsApp vazio em src/site.json: botões do WhatsApp ficam ocultos.")
     if not cfg.get("contato", {}).get("email"):
-        avisos.append("E-mail do formulário vazio em src/site.json: o envio fica desativado.")
+        avisos.append("E-mail do formulário vazio em src/site.json: o formulário fica oculto (contato pelo WhatsApp).")
     if not base:
         avisos.append("base_url vazia: canonical, hreflang, sitemap e og:image absolutos não foram gerados.")
 
@@ -166,6 +166,9 @@ def construir():
             # WhatsApp: a mensagem inicial sai no idioma desta página
             whatsapp_url=(f"https://wa.me/{whatsapp}?text={quote(loc['whatsapp_msg'])}" if whatsapp else "#"),
             whatsapp_oculto="" if whatsapp else " hidden",
+            # Instagram e formulário só aparecem quando configurados (nada de botão que não funciona)
+            instagram_oculto="" if instagram else " hidden",
+            form_oculto="" if (cfg.get("contato", {}).get("email") or cfg.get("contato", {}).get("web3formsChave")) else " hidden",
             whatsapp_exibir=(f"+{whatsapp[:2]} {whatsapp[2:4]} {whatsapp[4:-4]}-{whatsapp[-4:]}" if whatsapp else ""),
             # endereços de cada idioma, relativos a esta página (detecção automática de idioma)
             url_pt=(raiz + idiomas[0]["caminho"]) or "./",
