@@ -7,7 +7,7 @@ cd "$(dirname "$0")"
 MSG="${1:-Atualiza o site}"
 python src/build.py
 git add -A
-git diff --cached --quiet || git commit -q -m "$MSG"
+git diff --cached --quiet || git commit -q -m "$MSG" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 git push -q origin projeto
 TMP="$(mktemp -d)"
 git worktree add -q "$TMP" gh-pages
