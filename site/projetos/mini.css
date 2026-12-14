@@ -289,3 +289,35 @@ p { margin: 0; }
   .js .rev { opacity: 1; transform: none; }
   .planta > * { stroke-dashoffset: 0; }
 }
+
+/* ── Fotos dos projetos (geradas por IA, sem pessoas e sem texto) ─────── */
+.mini img { display: block; max-width: 100%; }
+.foto-faixa { margin: 0 0 clamp(28px, 4vw, 48px); aspect-ratio: 21 / 8; border-radius: var(--raio); overflow: hidden; }
+.foto-faixa img, .foto-retrato img { width: 100%; height: 100%; object-fit: cover; animation: respira 18s ease-in-out infinite alternate; }
+.foto-retrato { margin: 0; aspect-ratio: 4 / 5; border-radius: var(--raio); overflow: hidden; max-width: 520px; width: 100%; justify-self: center; }
+@media (max-width: 560px) { .foto-faixa { aspect-ratio: 4 / 3; } }
+
+/* Calma: a foto vive dentro do arco; a luz continua passando por cima */
+.calma-arco img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: respira 16s ease-in-out infinite alternate; }
+.calma-arco .calma-luz { mix-blend-mode: soft-light; opacity: .9; animation: luz-passa 10s ease-in-out infinite; }
+.calma-espaco { aspect-ratio: 4 / 5; }
+.calma-espaco img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.calma-espaco .sombra { mix-blend-mode: soft-light; }
+
+/* Traço: foto no painel maior; na galeria, o traço do projeto aparece sobre a foto */
+.traco-hero-arte img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.obra figure { position: relative; place-items: stretch; }
+.obra figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease), filter .6s var(--ease); }
+.obra figure svg { position: absolute; inset: 0; margin: auto; stroke: #fff; stroke-width: 1.4; opacity: 0; transition: opacity .6s var(--ease), transform .8s var(--ease); }
+.obra:hover figure img { transform: scale(1.04); filter: brightness(.45) grayscale(.4); }
+.obra:hover figure svg { opacity: 1; }
+
+/* Navalha: o poste gira encostado na foto da cadeira */
+.navalha-hero-arte figure { position: absolute; inset: 0 14% 0 0; margin: 0; border-radius: 24px; overflow: hidden; box-shadow: 0 40px 80px -30px rgb(0 0 0 / .7); }
+.navalha-hero-arte figure img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: respira 18s ease-in-out infinite alternate; }
+.navalha-hero-arte .poste { left: auto; right: 2%; translate: 0 0; width: 14%; top: 10%; bottom: 10%; }
+
+@keyframes respira { from { transform: scale(1); } to { transform: scale(1.06); } }
+@media (prefers-reduced-motion: reduce) {
+  .foto-faixa img, .foto-retrato img, .calma-arco img, .navalha-hero-arte figure img, .calma-arco .calma-luz { animation: none; }
+}
