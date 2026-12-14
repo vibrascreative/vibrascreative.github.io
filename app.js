@@ -477,6 +477,7 @@
         copia.classList.remove("tocando");
         copia.removeAttribute("aria-hidden");
         copia.style.removeProperty("--ry");
+        copia.querySelectorAll("img").forEach((im) => { im.loading = "eager"; }); // fotos já carregam ao abrir
         const corpo = copia.querySelector(".tela-corpo");
         corpo.tabIndex = 0;                          // rolável pelo teclado também
         palco.replaceChildren(copia);
@@ -523,7 +524,6 @@
         });
       };
       projetos.querySelectorAll(".projeto").forEach((art) => {
-        art.querySelector("[data-ver]").addEventListener("click", () => abrir(art));
         art.querySelector(".tela").addEventListener("click", () => abrir(art));
       });
       visor.querySelector(".visor-fechar").addEventListener("click", () => visor.close());

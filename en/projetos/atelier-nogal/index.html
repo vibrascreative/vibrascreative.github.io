@@ -1,0 +1,146 @@
+<!doctype html>
+<!--
+  VIBRAS Creative · mini-site conceitual "Atelier Nogal" — gerado por src/build.py
+  Fonte: src/projetos/_base.html (moldura) + src/projetos/atelier-nogal.html (conteúdo) + src/projetos/atelier-nogal.json (textos PT/EN).
+  Não edite este arquivo dentro de /site.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Atelier Nogal · Concept project · VIBRAS Creative</title>
+  <meta name="description" content="VIBRAS Creative concept project: an online store for a solid-wood furniture workshop.">
+  <!-- marca fictícia: não deve aparecer nas buscas como se fosse uma empresa real -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#221812">
+  <link rel="icon" href="../../../assets/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="alternate" hreflang="pt-BR" href="../../../projetos/atelier-nogal/">
+  <link rel="alternate" hreflang="en" href="../../../en/projetos/atelier-nogal/">
+  <link rel="preload" href="../../../assets/fontes/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../assets/fontes/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../projetos/mini.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script>(function(){try{if(localStorage.getItem("vibra-idioma")||navigator.webdriver||/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),q=l.indexOf("pt")===0?"pt":"en";if(q!=="en")location.replace((q==="pt"?"../../../projetos/atelier-nogal/":"../../../en/projetos/atelier-nogal/")+location.hash)}catch(e){}})()</script>
+</head>
+<body class="mini mini--atelier-nogal">
+<a class="pular" href="#conteudo">Skip to content</a>
+
+<div class="demo-faixa">
+  <a href="../../../en/#projetos"><span aria-hidden="true">←</span> Back to the VIBRAS Creative portfolio</a>
+  <span>Concept project · Fictional brand</span>
+</div>
+
+<header class="mh">
+  <div class="mini-wrap">
+    <a class="mh-marca" href="#conteudo" translate="no">Atelier Nogal</a>
+    <nav class="mh-nav" id="mh-nav" aria-label="Menu"><a href="#colecao">Collection</a><a href="#atelie">The workshop</a></nav>
+    <div class="mh-acoes">
+      <button class="carrinho-botao" type="button" aria-haspopup="dialog" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="carrinho-rotulo">Cart</span><b>0</b>
+      </button>
+      <div class="mh-idiomas" role="group" aria-label="Language">
+        <a href="../../../projetos/atelier-nogal/" hreflang="pt-BR" lang="pt-BR" data-idioma>PT</a>
+        <a href="../../../en/projetos/atelier-nogal/" hreflang="en" lang="en" data-idioma aria-current="true">EN</a>
+      </div>
+      <button class="mh-menu" type="button" aria-expanded="false" aria-controls="mh-nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- Atelier Nogal · móveis (conceito de loja). Seções: início, coleção com filtro, o ateliê.
+       Loja de demonstração: janela do produto (madeira, acabamento, quantidade) e carrinho salvo no navegador.
+       Nenhum pagamento é processado. -->
+
+  <section class="hero" aria-labelledby="h-inicio">
+    <div class="mini-wrap">
+      <div class="hero-texto" data-rev>
+        <span class="kicker">Solid wood furniture</span>
+        <h1 id="h-inicio">Furniture built to last generations.</h1>
+        <p class="lead">Handmade pieces, made to order, with certified wood and a natural finish.</p>
+        <a class="btn" href="#colecao">Shop the collection</a>
+      </div>
+      <div class="hero-arte nogal-hero-arte" aria-hidden="true"><figure><img src="../../../projetos/img/nogal-hero.webp" alt="" width="928" height="1152" decoding="async" fetchpriority="high"></figure></div>
+    </div>
+  </section>
+
+  <section class="ms" id="colecao" aria-labelledby="h-col">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">Shop</span><h2 id="h-col">Collection</h2><p class="lead">Choose the piece, the wood and the finish.</p></div>
+      <div class="chips" data-filtros="#produtos" role="group" aria-label="Filter collection" style="margin-bottom:28px">
+        <button type="button" class="chip" data-filtro="todos" aria-pressed="true">All</button>
+        <button type="button" class="chip" data-filtro="assento" aria-pressed="false">Seating</button>
+        <button type="button" class="chip" data-filtro="mesa" aria-pressed="false">Tables</button>
+        <button type="button" class="chip" data-filtro="guardar" aria-pressed="false">Storage</button>
+      </div>
+      <div class="produtos" id="produtos" data-rev><button type="button" class="produto" data-produto="cadeira" data-cat="assento" aria-haspopup="dialog"><span class="produto-fig"><svg viewBox="0 0 200 200" aria-hidden="true"><ellipse class="movel-sombra" cx="100" cy="182" rx="60" ry="7"/><path class="movel-escuro" d="M64 112 58 178h7l7-60zM136 112l6 66h-7l-7-60z"/><path class="movel-escuro" d="M66 52h7v62h-7zM127 52h7v62h-7z"/><path class="movel" d="M56 40Q100 20 144 40l-4 18Q100 42 60 58z"/><path class="movel" d="M48 108Q100 98 152 108l-4 15Q100 115 52 123z"/><path class="movel" d="M58 120 51 178h8l8-56zM142 120l7 58h-8l-8-56z"/></svg></span><span class="produto-info"><span class="produto-nome">Aro Chair</span><span class="produto-preco">$520</span></span><span class="produto-tipo">Seating</span></button><button type="button" class="produto" data-produto="mesa" data-cat="mesa" aria-haspopup="dialog"><span class="produto-fig"><svg viewBox="0 0 200 200" aria-hidden="true"><ellipse class="movel-sombra" cx="100" cy="182" rx="82" ry="7"/><path class="movel-escuro" d="M48 104h8l-2 74h-5zM144 104h8l-1 74h-5z"/><rect class="movel" x="14" y="86" width="172" height="20" rx="5"/><path class="movel" d="M30 104h11l-4 74h-6zM159 104h11l1 74h-6z"/></svg></span><span class="produto-info"><span class="produto-nome">Raiz Table</span><span class="produto-preco">$1,650</span></span><span class="produto-tipo">Dining table</span></button><button type="button" class="produto" data-produto="aparador" data-cat="guardar" aria-haspopup="dialog"><span class="produto-fig"><svg viewBox="0 0 200 200" aria-hidden="true"><ellipse class="movel-sombra" cx="100" cy="182" rx="76" ry="7"/><rect class="movel" x="26" y="74" width="148" height="80" rx="5"/><rect class="movel-escuro" x="32" y="80" width="66" height="68" rx="3"/><rect class="movel-escuro" x="102" y="80" width="66" height="68" rx="3"/><rect class="movel" x="88" y="104" width="4" height="20" rx="2"/><rect class="movel" x="108" y="104" width="4" height="20" rx="2"/><path class="movel" d="M36 154h8l-3 24h-4zM156 154h8l-1 24h-4z"/></svg></span><span class="produto-info"><span class="produto-nome">Linho Sideboard</span><span class="produto-preco">$1,180</span></span><span class="produto-tipo">Storage</span></button><button type="button" class="produto" data-produto="banqueta" data-cat="assento" aria-haspopup="dialog"><span class="produto-fig"><svg viewBox="0 0 200 200" aria-hidden="true"><ellipse class="movel-sombra" cx="100" cy="182" rx="44" ry="6"/><path class="movel-escuro" d="M96 86h8l1 92h-10z"/><path class="movel" d="M70 86h9L66 178h-8zM121 86h9l12 92h-8z"/><rect class="movel-escuro" x="74" y="132" width="52" height="5" rx="2"/><ellipse class="movel" cx="100" cy="84" rx="44" ry="11"/><ellipse class="movel-escuro" cx="100" cy="80" rx="40" ry="7" opacity=".35"/></svg></span><span class="produto-info"><span class="produto-nome">Seixo Stool</span><span class="produto-preco">$290</span></span><span class="produto-tipo">Seating</span></button><button type="button" class="produto" data-produto="estante" data-cat="guardar" aria-haspopup="dialog"><span class="produto-fig"><svg viewBox="0 0 200 200" aria-hidden="true"><ellipse class="movel-sombra" cx="100" cy="184" rx="58" ry="6"/><rect class="movel" x="46" y="14" width="8" height="168" rx="2"/><rect class="movel" x="146" y="14" width="8" height="168" rx="2"/><rect class="movel" x="46" y="30" width="108" height="7" rx="2"/><rect class="movel" x="46" y="74" width="108" height="7" rx="2"/><rect class="movel" x="46" y="124" width="108" height="7" rx="2"/><rect class="movel" x="46" y="170" width="108" height="7" rx="2"/><rect class="movel-escuro" x="62" y="46" width="8" height="28" rx="1"/><rect class="movel-escuro" x="72" y="50" width="7" height="24" rx="1"/><circle class="movel-escuro" cx="128" cy="112" r="11"/><rect class="movel-escuro" x="110" y="146" width="26" height="24" rx="2"/></svg></span><span class="produto-info"><span class="produto-nome">Vão Shelf</span><span class="produto-preco">$880</span></span><span class="produto-tipo">Storage</span></button><button type="button" class="produto" data-produto="centro" data-cat="mesa" aria-haspopup="dialog"><span class="produto-fig"><svg viewBox="0 0 200 200" aria-hidden="true"><ellipse class="movel-sombra" cx="100" cy="176" rx="84" ry="8"/><path class="movel-escuro" d="M60 128h8l-3 44h-5zM132 128h8l-1 44h-5z"/><path class="movel" d="M22 118Q30 98 100 100T182 116q0 14-82 16T22 118z"/><path class="movel-escuro" d="M22 118q8 12 78 12t82-14v6q-4 12-82 14T22 124z"/></svg></span><span class="produto-info"><span class="produto-nome">Lago Coffee Table</span><span class="produto-preco">$650</span></span><span class="produto-tipo">Table</span></button></div>
+      <p style="margin-top:28px;color:var(--suave);font-size:13px">Demo store · illustrative prices · no payment is processed.</p>
+    </div>
+  </section>
+
+  <section class="ms" id="atelie" aria-labelledby="h-atelie">
+    <div class="mini-wrap"><figure class="foto-faixa" aria-hidden="true"><img src="../../../projetos/img/nogal-veio.webp" alt="" width="1000" height="1000" decoding="async" loading="lazy"></figure></div>
+    <div class="mini-wrap duas">
+      <div data-rev>
+        <span class="kicker">The workshop</span>
+        <h2 id="h-atelie">Made by hand, piece by piece.</h2>
+        <p class="lead" style="margin-top:20px">Every piece starts from a simple drawing and wood chosen for its grain. Joints are cut by hand and the finish is natural, so the piece grows more beautiful with time.</p>
+        <ul class="lista-detalhes"><li>Wood from certified sources</li><li>Traditional joinery, no visible screws</li><li>Made to order</li></ul>
+      </div>
+      <div class="nogal-atelie-arte"><figure class="foto-retrato" aria-hidden="true"><img src="../../../projetos/img/nogal-oficina.webp" alt="" width="928" height="1152" decoding="async" loading="lazy"></figure>
+        <div class="amostras" data-rev><div class="amostra"><i style="background:#5b3a26"></i><span>Walnut</span></div><div class="amostra"><i style="background:#a87a4f"></i><span>Freijó</span></div><div class="amostra"><i style="background:#c9a67c"></i><span>Oak</span></div></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="mf">
+  <div class="mini-wrap">
+    <strong translate="no">Atelier Nogal</strong>
+    <p>Concept project created by VIBRAS Creative. Brand, copy and prices are fictional.</p>
+    <a href="../../../en/#projetos">Meet VIBRAS Creative</a>
+  </div>
+</footer>
+
+<dialog class="janela" id="janela-produto" aria-labelledby="j-nome">
+  <button class="fechar" type="button" aria-label="Close">×</button>
+  <div class="janela-grade">
+    <div class="janela-arte" data-j-arte></div>
+    <div class="janela-info">
+      <small class="kicker" style="margin:0" data-j-tipo></small>
+      <h2 id="j-nome" data-j-nome style="font-size:clamp(32px,4vw,48px)"></h2>
+      <p class="janela-preco" data-j-preco></p>
+      <p style="color:var(--suave)" data-j-desc></p>
+      <p style="font-size:14px"><b>Dimensions:</b> <span data-j-medidas></span></p>
+      <div class="campo"><span class="kicker" style="margin:0">Wood · <span data-j-madeira-nome></span></span>
+        <div class="madeiras" data-j-madeiras role="radiogroup" aria-label="Wood"></div></div>
+      <div class="campo"><span class="kicker" style="margin:0">Finish</span>
+        <div class="chips" data-j-acabamentos role="radiogroup" aria-label="Finish"></div></div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+        <div class="qtd" role="group" aria-label="Quantity"><button type="button" data-qtd="-1" aria-label="Decrease quantity">−</button><output data-j-qtd>1</output><button type="button" data-qtd="1" aria-label="Increase quantity">+</button></div>
+        <button class="btn" type="button" data-adicionar style="flex:1">Add to cart</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="janela gaveta" id="gaveta-carrinho" aria-labelledby="g-titulo">
+  <button class="fechar" type="button" aria-label="Close">×</button>
+  <div class="gaveta-topo"><h2 id="g-titulo" style="font-size:34px">Cart</h2></div>
+  <div style="overflow-y:auto"><p class="gaveta-vazia">Your cart is empty.</p><ul class="gaveta-itens"></ul></div>
+  <div class="gaveta-rodape">
+    <div class="gaveta-total"><span>Subtotal</span><span data-total></span></div>
+    <small>Demo store · illustrative prices · no payment is processed.</small>
+    <button class="btn" type="button" data-finalizar>Checkout</button>
+    <p class="aviso" data-aviso-final role="status" tabindex="-1" hidden>This is a demo store created by VIBRAS Creative: no order is placed and no payment is charged.</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="dados-loja">{"moeda": "USD", "acabamentos": ["Natural", "Dark oil"], "madeiras": [{"id": "nogueira", "cor": "#5b3a26", "nome": "Walnut"}, {"id": "freijo", "cor": "#a87a4f", "nome": "Freijó"}, {"id": "carvalho", "cor": "#c9a67c", "nome": "Oak"}], "produtos": [{"id": "cadeira", "nome": "Aro Chair", "tipo": "Seating", "desc": "A one-piece curved back and a comfortable seat for long dinners.", "medidas": "17.7 × 20.5 × 31.5 in", "preco": 520}, {"id": "mesa", "nome": "Raiz Table", "tipo": "Dining table", "desc": "A solid top with softened edges, seating six to eight.", "medidas": "78.7 × 37.4 × 29.9 in", "preco": 1650}, {"id": "aparador", "nome": "Linho Sideboard", "tipo": "Storage", "desc": "Sliding doors with handles carved into the wood itself.", "medidas": "63 × 16.5 × 30.7 in", "preco": 1180}, {"id": "banqueta", "nome": "Seixo Stool", "tipo": "Seating", "desc": "A turned seat on three legs, for kitchen or counter.", "medidas": "15 × 15 × 25.6 in", "preco": 290}, {"id": "estante", "nome": "Vão Shelf", "tipo": "Storage", "desc": "Shelves at varying heights for books and objects.", "medidas": "35.4 × 13.8 × 70.9 in", "preco": 880}, {"id": "centro", "nome": "Lago Coffee Table", "tipo": "Table", "desc": "An organic top on recessed legs, light in the living room.", "medidas": "43.3 × 25.6 × 15 in", "preco": 650}], "artes": {"cadeira": "<ellipse class=\"movel-sombra\" cx=\"100\" cy=\"182\" rx=\"60\" ry=\"7\"/><path class=\"movel-escuro\" d=\"M64 112 58 178h7l7-60zM136 112l6 66h-7l-7-60z\"/><path class=\"movel-escuro\" d=\"M66 52h7v62h-7zM127 52h7v62h-7z\"/><path class=\"movel\" d=\"M56 40Q100 20 144 40l-4 18Q100 42 60 58z\"/><path class=\"movel\" d=\"M48 108Q100 98 152 108l-4 15Q100 115 52 123z\"/><path class=\"movel\" d=\"M58 120 51 178h8l8-56zM142 120l7 58h-8l-8-56z\"/>", "mesa": "<ellipse class=\"movel-sombra\" cx=\"100\" cy=\"182\" rx=\"82\" ry=\"7\"/><path class=\"movel-escuro\" d=\"M48 104h8l-2 74h-5zM144 104h8l-1 74h-5z\"/><rect class=\"movel\" x=\"14\" y=\"86\" width=\"172\" height=\"20\" rx=\"5\"/><path class=\"movel\" d=\"M30 104h11l-4 74h-6zM159 104h11l1 74h-6z\"/>", "aparador": "<ellipse class=\"movel-sombra\" cx=\"100\" cy=\"182\" rx=\"76\" ry=\"7\"/><rect class=\"movel\" x=\"26\" y=\"74\" width=\"148\" height=\"80\" rx=\"5\"/><rect class=\"movel-escuro\" x=\"32\" y=\"80\" width=\"66\" height=\"68\" rx=\"3\"/><rect class=\"movel-escuro\" x=\"102\" y=\"80\" width=\"66\" height=\"68\" rx=\"3\"/><rect class=\"movel\" x=\"88\" y=\"104\" width=\"4\" height=\"20\" rx=\"2\"/><rect class=\"movel\" x=\"108\" y=\"104\" width=\"4\" height=\"20\" rx=\"2\"/><path class=\"movel\" d=\"M36 154h8l-3 24h-4zM156 154h8l-1 24h-4z\"/>", "banqueta": "<ellipse class=\"movel-sombra\" cx=\"100\" cy=\"182\" rx=\"44\" ry=\"6\"/><path class=\"movel-escuro\" d=\"M96 86h8l1 92h-10z\"/><path class=\"movel\" d=\"M70 86h9L66 178h-8zM121 86h9l12 92h-8z\"/><rect class=\"movel-escuro\" x=\"74\" y=\"132\" width=\"52\" height=\"5\" rx=\"2\"/><ellipse class=\"movel\" cx=\"100\" cy=\"84\" rx=\"44\" ry=\"11\"/><ellipse class=\"movel-escuro\" cx=\"100\" cy=\"80\" rx=\"40\" ry=\"7\" opacity=\".35\"/>", "estante": "<ellipse class=\"movel-sombra\" cx=\"100\" cy=\"184\" rx=\"58\" ry=\"6\"/><rect class=\"movel\" x=\"46\" y=\"14\" width=\"8\" height=\"168\" rx=\"2\"/><rect class=\"movel\" x=\"146\" y=\"14\" width=\"8\" height=\"168\" rx=\"2\"/><rect class=\"movel\" x=\"46\" y=\"30\" width=\"108\" height=\"7\" rx=\"2\"/><rect class=\"movel\" x=\"46\" y=\"74\" width=\"108\" height=\"7\" rx=\"2\"/><rect class=\"movel\" x=\"46\" y=\"124\" width=\"108\" height=\"7\" rx=\"2\"/><rect class=\"movel\" x=\"46\" y=\"170\" width=\"108\" height=\"7\" rx=\"2\"/><rect class=\"movel-escuro\" x=\"62\" y=\"46\" width=\"8\" height=\"28\" rx=\"1\"/><rect class=\"movel-escuro\" x=\"72\" y=\"50\" width=\"7\" height=\"24\" rx=\"1\"/><circle class=\"movel-escuro\" cx=\"128\" cy=\"112\" r=\"11\"/><rect class=\"movel-escuro\" x=\"110\" y=\"146\" width=\"26\" height=\"24\" rx=\"2\"/>", "centro": "<ellipse class=\"movel-sombra\" cx=\"100\" cy=\"176\" rx=\"84\" ry=\"8\"/><path class=\"movel-escuro\" d=\"M60 128h8l-3 44h-5zM132 128h8l-1 44h-5z\"/><path class=\"movel\" d=\"M22 118Q30 98 100 100T182 116q0 14-82 16T22 118z\"/><path class=\"movel-escuro\" d=\"M22 118q8 12 78 12t82-14v6q-4 12-82 14T22 124z\"/>"}, "textos": {"abrirCarrinho": "Cart, {n} items", "menos": "Decrease quantity", "mais": "Increase quantity", "remover": "Remove"}}</script>
+<script>
+  // a escolha manual de idioma fica salva, como no site principal
+  document.querySelectorAll("[data-idioma]").forEach(function (a) { a.addEventListener("click", function () { try { localStorage.setItem("vibra-idioma", a.getAttribute("hreflang")); } catch (e) {} }); });
+</script>
+<script src="../../../projetos/mini.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<!--
+  VIBRAS Creative · mini-site conceitual "Navalha & Co." — gerado por src/build.py
+  Fonte: src/projetos/_base.html (moldura) + src/projetos/navalha-co.html (conteúdo) + src/projetos/navalha-co.json (textos PT/EN).
+  Não edite este arquivo dentro de /site.
+-->
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Navalha & Co. · Projeto conceitual · VIBRAS Creative</title>
+  <meta name="description" content="Projeto conceitual da VIBRAS Creative: site para uma barbearia, com serviços e reserva de horário.">
+  <!-- marca fictícia: não deve aparecer nas buscas como se fosse uma empresa real -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#10241D">
+  <link rel="icon" href="../../assets/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="alternate" hreflang="pt-BR" href="../../projetos/navalha-co/">
+  <link rel="alternate" hreflang="en" href="../../en/projetos/navalha-co/">
+  <link rel="preload" href="../../assets/fontes/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fontes/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../projetos/mini.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script>(function(){try{if(localStorage.getItem("vibra-idioma")||navigator.webdriver||/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),q=l.indexOf("pt")===0?"pt":"en";if(q!=="pt")location.replace((q==="pt"?"../../projetos/navalha-co/":"../../en/projetos/navalha-co/")+location.hash)}catch(e){}})()</script>
+</head>
+<body class="mini mini--navalha-co">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="demo-faixa">
+  <a href="../../#projetos"><span aria-hidden="true">←</span> Voltar ao portfólio da VIBRAS Creative</a>
+  <span>Projeto conceitual · Marca fictícia</span>
+</div>
+
+<header class="mh">
+  <div class="mini-wrap">
+    <a class="mh-marca" href="#conteudo" translate="no">Navalha & Co.</a>
+    <nav class="mh-nav" id="mh-nav" aria-label="Menu"><a href="#servicos">Serviços</a><a href="#casa">A casa</a><a href="#reservar">Reservar</a></nav>
+    <div class="mh-acoes">
+      
+      <div class="mh-idiomas" role="group" aria-label="Idioma">
+        <a href="../../projetos/navalha-co/" hreflang="pt-BR" lang="pt-BR" data-idioma aria-current="true">PT</a>
+        <a href="../../en/projetos/navalha-co/" hreflang="en" lang="en" data-idioma>EN</a>
+      </div>
+      <button class="mh-menu" type="button" aria-expanded="false" aria-controls="mh-nav" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- Navalha & Co. · barbearia (conceito). Seções: início, serviços, a casa, reserva em 3 passos. -->
+  <section class="hero" aria-labelledby="h-inicio">
+    <div class="mini-wrap">
+      <div class="hero-texto" data-rev>
+        <span class="kicker">Barbearia</span>
+        <h1 id="h-inicio">Corte, barba e tempo para você.</h1>
+        <p class="lead">Barbearia de bairro com cadeiras de couro, toalha quente e hora marcada. Reserve em poucos toques.</p>
+        <a class="btn" href="#reservar">Reservar horário</a>
+      </div>
+      <div class="hero-arte navalha-hero-arte" aria-hidden="true"><figure><img src="../../projetos/img/navalha-hero.webp" alt="" width="928" height="1152" decoding="async" fetchpriority="high"></figure><div class="poste"><i></i></div></div>
+    </div>
+  </section>
+
+  <section class="ms" id="servicos" aria-labelledby="h-serv">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">Cardápio</span><h2 id="h-serv">Serviços</h2></div>
+      <figure class="foto-faixa" aria-hidden="true"><img src="../../projetos/img/navalha-bancada.webp" alt="" width="1000" height="750" decoding="async" loading="lazy"></figure>
+      <ul class="servicos-lista" data-rev>
+        <li><b>Corte</b><span>40 min</span><p>Tesoura e máquina, lavagem e finalização com pomada.</p></li>
+        <li><b>Barba</b><span>30 min</span><p>Toalha quente, navalha e hidratação com óleo.</p></li>
+        <li><b>Corte + barba</b><span>70 min</span><p>O ritual completo, sem pressa.</p></li>
+        <li><b>Acabamento</b><span>20 min</span><p>Pezinho e contornos entre um corte e outro.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ms" id="casa" aria-labelledby="h-casa">
+    <div class="mini-wrap duas">
+      <figure class="foto-retrato" aria-hidden="true"><img src="../../projetos/img/navalha-casa.webp" alt="" width="928" height="1152" decoding="async" loading="lazy"></figure>
+      <div data-rev>
+        <span class="kicker">A casa</span>
+        <h2 id="h-casa">Cadeiras de couro, toalha quente e conversa boa.</h2>
+        <p class="lead" style="margin-top:20px">Um lugar para sair do ritmo da semana: café passado na hora, música baixa e barbeiros que conhecem o seu corte.</p>
+        <ul class="lista-detalhes"><li>Café e água sempre à disposição</li><li>Hora marcada, sem fila</li><li>Produtos à venda no balcão</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms" id="reservar" aria-labelledby="h-res">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">Reserva</span><h2 id="h-res">Reserve em três passos</h2><p class="lead">Escolha o serviço, o dia e o horário que preferir.</p></div>
+      <form class="agenda" data-agenda data-inicio="9" data-fim="19" data-passo="30" data-qtd-dias="8"
+            data-ok="Reserva feita! <b>{servico}</b> em <b>{dia}</b>, às <b>{hora}</b>." data-demo="Demonstração: nada é enviado." novalidate>
+        <template data-servico="Corte">Corte · 40 min</template>
+        <template data-servico="Barba">Barba · 30 min</template>
+        <template data-servico="Corte + barba">Corte + barba · 70 min</template>
+        <template data-servico="Acabamento">Acabamento · 20 min</template>
+        <fieldset><legend>1 · Serviço</legend><div class="chips" data-servicos role="radiogroup" aria-label="Serviço"></div></fieldset>
+        <fieldset><legend>2 · Dia</legend><div class="dias-trilho" data-dias role="radiogroup" aria-label="Dia"></div></fieldset>
+        <fieldset hidden><legend>3 · Horário</legend><div class="chips" data-horas role="radiogroup" aria-label="Horário"></div></fieldset>
+        <noscript><p class="aviso">Ative o JavaScript para testar esta demonstração.</p></noscript>
+        <button class="btn" type="submit" data-confirmar disabled>Confirmar reserva</button>
+        <p class="aviso" data-saida role="status" tabindex="-1" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="mf">
+  <div class="mini-wrap">
+    <strong translate="no">Navalha & Co.</strong>
+    <p>Projeto conceitual criado pela VIBRAS Creative. Marca, textos e valores são fictícios.</p>
+    <a href="../../#projetos">Conheça a VIBRAS Creative</a>
+  </div>
+</footer>
+
+
+<script>
+  // a escolha manual de idioma fica salva, como no site principal
+  document.querySelectorAll("[data-idioma]").forEach(function (a) { a.addEventListener("click", function () { try { localStorage.setItem("vibra-idioma", a.getAttribute("hreflang")); } catch (e) {} }); });
+</script>
+<script src="../../projetos/mini.js" defer></script>
+</body>
+</html>
