@@ -54,6 +54,7 @@
 
 /* ── 3. Base ──────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: var(--topo-h); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
@@ -524,6 +525,10 @@ html:not(.js) .nichos { display: none; }
 /* ── 13. Contato ──────────────────────────────────────────────────────── */
 .secao--contato { justify-items: center; padding-bottom: 12vh; }
 .painel--form { width: 100%; max-width: 760px; }
+.contato-canais { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.contato-canais .botao { flex: 1 1 240px; justify-content: center; width: auto; margin: 0; }
+.botao svg { width: 20px; height: 20px; flex: none; }
+.rodape-fone { color: var(--cinza); margin-left: .35em; }
 .ou { display: flex; align-items: center; gap: 16px; margin: 30px 0 4px; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--cinza); }
 .ou::before, .ou::after { content: ""; flex: 1; height: 1px; background: var(--linha); }
 .form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
@@ -677,3 +682,17 @@ html:not(.js) .momento:not(.momento--1), html:not(.js) .cine-dica { display: non
   .sigla-item::before { top: -1px; }
   .sigla-letra { grid-row: span 2; font-size: 64px; margin: 0; }
 }
+
+/* ── WhatsApp flutuante ──────────────────────────────────────────────── */
+.whats-flutuante { position: fixed; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 40;
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--champanhe); color: var(--preto); box-shadow: 0 12px 34px -10px rgb(0 0 0 / .7), 0 0 0 1px rgb(233 212 190 / .25);
+  opacity: 0; transform: translateY(14px) scale(.92); pointer-events: none;
+  transition: opacity .5s var(--ease), transform .6s var(--ease), background .3s var(--ease); }
+.whats-flutuante svg { width: 28px; height: 28px; }
+.whats-flutuante.visivel { opacity: 1; transform: none; pointer-events: auto; }
+.whats-flutuante:hover { background: var(--branco); }
+.whats-flutuante:focus-visible { outline: 2px solid var(--champanhe); outline-offset: 4px; }
+html:not(.js) .whats-flutuante { opacity: 1; transform: none; pointer-events: auto; }
+body.menu-aberto .whats-flutuante, body.visor-aberto .whats-flutuante { opacity: 0; pointer-events: none; }
+@media (max-width: 600px) { .whats-flutuante { width: 52px; height: 52px; } .contato-canais .botao { flex: 1 1 100%; justify-content: center; } }

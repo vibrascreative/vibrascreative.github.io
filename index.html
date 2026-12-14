@@ -31,8 +31,12 @@
   <link rel="preload" href="assets/fontes/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/marca/v-simbolo.png" as="image">
   <link rel="stylesheet" href="estilo.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "VIBRAS Creative", "slogan": "Where vision meets design.", "description": "Estúdio criativo de sites profissionais e experiências digitais cinematográficas para empresas de serviços. Atendimento online no Brasil e no exterior.", "inLanguage": "pt-BR", "knowsLanguage": ["pt-BR", "en"], "areaServed": "Worldwide", "url": "https://vibrascreative.github.io/", "logo": "https://vibrascreative.github.io/assets/marca/icone-512.png", "image": "https://vibrascreative.github.io/assets/marca/og.jpg"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "VIBRAS Creative", "slogan": "Where vision meets design.", "description": "Estúdio criativo de sites profissionais e experiências digitais cinematográficas para empresas de serviços. Atendimento online no Brasil e no exterior.", "inLanguage": "pt-BR", "knowsLanguage": ["pt-BR", "en"], "areaServed": "Worldwide", "url": "https://vibrascreative.github.io/", "logo": "https://vibrascreative.github.io/assets/marca/icone-512.png", "image": "https://vibrascreative.github.io/assets/marca/og.jpg", "telephone": "+557388018407"}</script>
   <script>document.documentElement.classList.add("js")</script>
+  <!-- Idioma automático: na primeira visita (sem escolha manual salva), quem tem o navegador em
+       português vê a versão PT; os demais, a EN. Robôs de busca não são redirecionados.
+       A escolha manual (PT | EN) fica salva e passa a valer sempre. -->
+  <script>(function(){try{if(localStorage.getItem("vibra-idioma")||navigator.webdriver||/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),q=l.indexOf("pt")===0?"pt":"en";if(q!=="pt")location.replace((q==="pt"?"./":"en/")+location.hash)}catch(e){}})()</script>
 </head>
 <body>
 
@@ -42,7 +46,7 @@
 <header class="topo">
   <a href="#inicio" class="marca" aria-label="VIBRAS Creative, início">
     <img src="assets/marca/v-simbolo.png" alt="" class="marca-v" width="38" height="35">
-    <span class="marca-texto"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
+    <span class="marca-texto" translate="no"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
   </a>
 
   <nav class="menu" id="menu" aria-label="Seções do site">
@@ -411,14 +415,20 @@
       <span class="rotulo">07 <b>/</b> Contato</span>
       <h2 id="t-contato">Vamos trabalhar juntos.</h2>
       <p>Conte o que a sua empresa faz e o que espera do novo site. Cada proposta é preparada sob medida para o seu projeto.</p>
-      <a class="botao botao--instagram" href="#instagram-pendente" target="_blank" rel="noopener" data-instagram>
+      <div class="contato-canais">
+      <a class="botao botao--whatsapp" href="https://wa.me/557388018407?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20VIBRAS%20Creative%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4.2 19.8l1.1-3.9A8.3 8.3 0 1 1 8.4 19z"/><path fill="currentColor" d="M9.3 7.6c.2-.4.5-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1.3 1.7 2.5 2.2.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .5-.2 1.2-.8 1.6-.6.4-1.5.6-2.9 0-1.9-.8-3.4-2.4-4.2-3.9-.6-1.2-.6-2.3-.2-3.1z"/></svg>
+        Conversar no WhatsApp
+      </a>
+      <a class="botao botao--linha botao--instagram" href="#instagram-pendente" target="_blank" rel="noopener" data-instagram hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
         Falar pelo Instagram
       </a>
-      <p class="ou"><span>ou envie uma mensagem</span></p>
-      <form class="form" novalidate
+      </div>
+      <p class="ou" hidden><span>ou envie uma mensagem</span></p>
+      <form class="form" novalidate hidden
         data-validar="Confira os campos destacados." data-enviando="Enviando…" data-ok="Mensagem recebida. Retornaremos em breve."
-        data-falha="Não foi possível enviar agora. Tente de novo ou fale pelo Instagram." data-config="O formulário ainda está sendo configurado. Fale pelo Instagram." data-assunto="Novo contato pelo site VIBRAS Creative">
+        data-falha="Não foi possível enviar agora. Tente de novo ou fale pelo Instagram." data-config="O formulário ainda está sendo configurado. Fale pelo WhatsApp." data-assunto="Novo contato pelo site VIBRAS Creative">
         <div class="campo">
           <label for="f-nome">Nome</label>
           <input id="f-nome" name="nome" autocomplete="name" required>
@@ -446,18 +456,22 @@
     <div class="rodape-marca">
       <img src="assets/marca/v-simbolo.png" alt="" width="44" height="40" loading="lazy">
       <div>
-        <span class="marca-texto"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
+        <span class="marca-texto" translate="no"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
         <span class="rodape-slogan" lang="en">Where vision meets design.</span>
       </div>
     </div>
     <p class="rodape-info">Estúdio digital · Atendimento online · Brasil e exterior</p>
     <div class="rodape-links">
-      <a href="#instagram-pendente" target="_blank" rel="noopener" data-instagram>Instagram</a>
+      <a href="https://wa.me/557388018407?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20VIBRAS%20Creative%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">WhatsApp <span class="rodape-fone">+55 73 8801-8407</span></a>
+      <a href="#instagram-pendente" target="_blank" rel="noopener" data-instagram hidden>Instagram</a>
       <div class="idiomas" role="group" aria-label="Idioma"><a href="./" hreflang="pt-BR" lang="pt-BR" title="Português" data-idioma aria-current="true">PT</a><a href="en/" hreflang="en" lang="en" title="English" data-idioma>EN</a></div>
     </div>
     <p class="rodape-copy">© <span data-ano>2026</span> VIBRAS Creative · Todos os direitos reservados.</p>
   </div>
 </footer>
+
+<!-- WhatsApp flutuante: aparece depois da abertura e some na seção de contato (app.js → bloco 9b) -->
+<a class="whats-flutuante" href="https://wa.me/557388018407?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20VIBRAS%20Creative%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener" aria-label="Conversar com a VIBRAS Creative no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4.2 19.8l1.1-3.9A8.3 8.3 0 1 1 8.4 19z"/><path fill="currentColor" d="M9.3 7.6c.2-.4.5-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.7 1.3 1.7 2.5 2.2.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .5-.2 1.2-.8 1.6-.6.4-1.5.6-2.9 0-1.9-.8-3.4-2.4-4.2-3.9-.6-1.2-.6-2.3-.2-3.1z"/></svg></a>
 
 <!-- ═══ VISOR: projeto conceitual em tela cheia (aberto por "Ver projeto") ═ -->
 <dialog class="visor" aria-labelledby="visor-titulo">
