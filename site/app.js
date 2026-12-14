@@ -477,6 +477,7 @@
         copia.classList.remove("tocando");
         copia.removeAttribute("aria-hidden");
         copia.style.removeProperty("--ry");
+        copia.querySelectorAll("img").forEach((im) => { im.loading = "eager"; }); // fotos já carregam ao abrir
         const corpo = copia.querySelector(".tela-corpo");
         corpo.tabIndex = 0;                          // rolável pelo teclado também
         palco.replaceChildren(copia);
