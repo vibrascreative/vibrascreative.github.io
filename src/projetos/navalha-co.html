@@ -1,0 +1,55 @@
+  <!-- Navalha & Co. · barbearia (conceito). Seções: início, serviços, a casa, reserva em 3 passos. -->
+  <section class="hero" aria-labelledby="h-inicio">
+    <div class="mini-wrap">
+      <div class="hero-texto" data-rev>
+        <span class="kicker">{{hero_kicker}}</span>
+        <h1 id="h-inicio">{{hero_titulo}}</h1>
+        <p class="lead">{{hero_texto}}</p>
+        <a class="btn" href="#reservar">{{cta}}</a>
+      </div>
+      <div class="hero-arte" aria-hidden="true"><div class="poste"><i></i></div></div>
+    </div>
+  </section>
+
+  <section class="ms" id="servicos" aria-labelledby="h-serv">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">{{serv_kicker}}</span><h2 id="h-serv">{{serv_titulo}}</h2></div>
+      <ul class="servicos-lista" data-rev>
+        <li><b>{{s1}}</b><span>{{s1_tempo}}</span><p>{{s1_texto}}</p></li>
+        <li><b>{{s2}}</b><span>{{s2_tempo}}</span><p>{{s2_texto}}</p></li>
+        <li><b>{{s3}}</b><span>{{s3_tempo}}</span><p>{{s3_texto}}</p></li>
+        <li><b>{{s4}}</b><span>{{s4_tempo}}</span><p>{{s4_texto}}</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ms" id="casa" aria-labelledby="h-casa">
+    <div class="mini-wrap duas">
+      <div class="cadeira" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><i class="c5"></i></div>
+      <div data-rev>
+        <span class="kicker">{{casa_kicker}}</span>
+        <h2 id="h-casa">{{casa_titulo}}</h2>
+        <p class="lead" style="margin-top:20px">{{casa_texto}}</p>
+        <ul class="lista-detalhes"><li>{{c1}}</li><li>{{c2}}</li><li>{{c3}}</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms" id="reservar" aria-labelledby="h-res">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">{{res_kicker}}</span><h2 id="h-res">{{res_titulo}}</h2><p class="lead">{{res_texto}}</p></div>
+      <form class="agenda" data-agenda data-inicio="9" data-fim="19" data-passo="30" data-qtd-dias="8"
+            data-ok="{{res_ok}}" data-demo="{{t_demo_envio}}" novalidate>
+        <template data-servico="{{s1}}">{{s1}} · {{s1_tempo}}</template>
+        <template data-servico="{{s2}}">{{s2}} · {{s2_tempo}}</template>
+        <template data-servico="{{s3}}">{{s3}} · {{s3_tempo}}</template>
+        <template data-servico="{{s4}}">{{s4}} · {{s4_tempo}}</template>
+        <fieldset><legend>1 · {{res_servico}}</legend><div class="chips" data-servicos role="radiogroup" aria-label="{{res_servico}}"></div></fieldset>
+        <fieldset><legend>2 · {{res_dia}}</legend><div class="dias-trilho" data-dias role="radiogroup" aria-label="{{res_dia}}"></div></fieldset>
+        <fieldset hidden><legend>3 · {{res_hora}}</legend><div class="chips" data-horas role="radiogroup" aria-label="{{res_hora}}"></div></fieldset>
+        <noscript><p class="aviso">{{t_sem_js}}</p></noscript>
+        <button class="btn" type="submit" data-confirmar disabled>{{res_botao}}</button>
+        <p class="aviso" data-saida role="status" tabindex="-1" hidden></p>
+      </form>
+    </div>
+  </section>

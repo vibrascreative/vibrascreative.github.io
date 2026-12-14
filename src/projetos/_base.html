@@ -1,0 +1,67 @@
+<!doctype html>
+<!--
+  VIBRAS Creative · mini-site conceitual "{{marca}}" — gerado por src/build.py
+  Fonte: src/projetos/_base.html (moldura) + src/projetos/{{slug}}.html (conteúdo) + src/projetos/{{slug}}.json (textos PT/EN).
+  Não edite este arquivo dentro de /site.
+-->
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{marca}} · {{t_selo}} · VIBRAS Creative</title>
+  <meta name="description" content="{{descricao}}">
+  <!-- marca fictícia: não deve aparecer nas buscas como se fosse uma empresa real -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="{{cor_tema}}">
+  <link rel="icon" href="{{raiz}}assets/marca/icone-32.png" sizes="32x32" type="image/png">
+  <link rel="alternate" hreflang="pt-BR" href="{{url_pt}}">
+  <link rel="alternate" hreflang="en" href="{{url_en}}">
+  <link rel="preload" href="{{raiz}}assets/fontes/manrope-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{raiz}}assets/fontes/instrument-serif-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{raiz}}projetos/mini.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script>(function(){try{if(localStorage.getItem("vibra-idioma")||navigator.webdriver||/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),q=l.indexOf("pt")===0?"pt":"en";if(q!=="{{codigo}}")location.replace((q==="pt"?"{{url_pt}}":"{{url_en}}")+location.hash)}catch(e){}})()</script>
+</head>
+<body class="mini mini--{{slug}}">
+<a class="pular" href="#conteudo">{{t_pular}}</a>
+
+<div class="demo-faixa">
+  <a href="{{voltar_url}}"><span aria-hidden="true">←</span> {{t_voltar}}</a>
+  <span>{{t_selo}} · {{t_ficticia}}</span>
+</div>
+
+<header class="mh">
+  <div class="mini-wrap">
+    <a class="mh-marca" href="#conteudo" translate="no">{{marca}}</a>
+    <nav class="mh-nav" id="mh-nav" aria-label="{{t_menu}}">{{nav_links}}</nav>
+    <div class="mh-acoes">
+      {{acoes_topo}}
+      <div class="mh-idiomas" role="group" aria-label="{{t_idioma}}">
+        <a href="{{url_pt}}" hreflang="pt-BR" lang="pt-BR" data-idioma{{atual_pt}}>PT</a>
+        <a href="{{url_en}}" hreflang="en" lang="en" data-idioma{{atual_en}}>EN</a>
+      </div>
+      <button class="mh-menu" type="button" aria-expanded="false" aria-controls="mh-nav" aria-label="{{t_menu}}"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+{{conteudo}}
+</main>
+
+<footer class="mf">
+  <div class="mini-wrap">
+    <strong translate="no">{{marca}}</strong>
+    <p>{{t_rodape}}</p>
+    <a href="{{voltar_url}}">{{t_criado}}</a>
+  </div>
+</footer>
+
+{{extra_final}}
+<script>
+  // a escolha manual de idioma fica salva, como no site principal
+  document.querySelectorAll("[data-idioma]").forEach(function (a) { a.addEventListener("click", function () { try { localStorage.setItem("vibra-idioma", a.getAttribute("hreflang")); } catch (e) {} }); });
+</script>
+<script src="{{raiz}}projetos/mini.js" defer></script>
+</body>
+</html>

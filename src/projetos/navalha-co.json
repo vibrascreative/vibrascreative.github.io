@@ -1,0 +1,102 @@
+{
+  "marca": "Navalha & Co.",
+  "cor_tema": "#10241D",
+  "pt": {
+    "descricao": "Projeto conceitual da VIBRAS Creative: site para uma barbearia, com serviços e reserva de horário.",
+    "nav": [
+      [
+        "#servicos",
+        "Serviços"
+      ],
+      [
+        "#casa",
+        "A casa"
+      ],
+      [
+        "#reservar",
+        "Reservar"
+      ]
+    ],
+    "hero_kicker": "Barbearia",
+    "hero_titulo": "Corte, barba e tempo para você.",
+    "hero_texto": "Barbearia de bairro com cadeiras de couro, toalha quente e hora marcada. Reserve em poucos toques.",
+    "cta": "Reservar horário",
+    "serv_kicker": "Cardápio",
+    "serv_titulo": "Serviços",
+    "s1": "Corte",
+    "s1_tempo": "40 min",
+    "s1_texto": "Tesoura e máquina, lavagem e finalização com pomada.",
+    "s2": "Barba",
+    "s2_tempo": "30 min",
+    "s2_texto": "Toalha quente, navalha e hidratação com óleo.",
+    "s3": "Corte + barba",
+    "s3_tempo": "70 min",
+    "s3_texto": "O ritual completo, sem pressa.",
+    "s4": "Acabamento",
+    "s4_tempo": "20 min",
+    "s4_texto": "Pezinho e contornos entre um corte e outro.",
+    "casa_kicker": "A casa",
+    "casa_titulo": "Cadeiras de couro, toalha quente e conversa boa.",
+    "casa_texto": "Um lugar para sair do ritmo da semana: café passado na hora, música baixa e barbeiros que conhecem o seu corte.",
+    "c1": "Café e água sempre à disposição",
+    "c2": "Hora marcada, sem fila",
+    "c3": "Produtos à venda no balcão",
+    "res_kicker": "Reserva",
+    "res_titulo": "Reserve em três passos",
+    "res_texto": "Escolha o serviço, o dia e o horário que preferir.",
+    "res_servico": "Serviço",
+    "res_dia": "Dia",
+    "res_hora": "Horário",
+    "res_botao": "Confirmar reserva",
+    "res_ok": "Reserva feita! <b>{servico}</b> em <b>{dia}</b>, às <b>{hora}</b>."
+  },
+  "en": {
+    "descricao": "VIBRAS Creative concept project: a barbershop website with services and online booking.",
+    "nav": [
+      [
+        "#servicos",
+        "Services"
+      ],
+      [
+        "#casa",
+        "The shop"
+      ],
+      [
+        "#reservar",
+        "Book"
+      ]
+    ],
+    "hero_kicker": "Barbershop",
+    "hero_titulo": "Cut, shave and time for yourself.",
+    "hero_texto": "A neighborhood barbershop with leather chairs, hot towels and set appointments. Book in a few taps.",
+    "cta": "Book a time",
+    "serv_kicker": "Menu",
+    "serv_titulo": "Services",
+    "s1": "Haircut",
+    "s1_tempo": "40 min",
+    "s1_texto": "Scissors and clippers, wash and a pomade finish.",
+    "s2": "Beard",
+    "s2_tempo": "30 min",
+    "s2_texto": "Hot towel, straight razor and beard oil.",
+    "s3": "Cut + beard",
+    "s3_tempo": "70 min",
+    "s3_texto": "The full ritual, no rush.",
+    "s4": "Line-up",
+    "s4_tempo": "20 min",
+    "s4_texto": "Neckline and edges between haircuts.",
+    "casa_kicker": "The shop",
+    "casa_titulo": "Leather chairs, hot towels and good conversation.",
+    "casa_texto": "A place to step out of the week's pace: freshly brewed coffee, low music and barbers who know your cut.",
+    "c1": "Coffee and water always on hand",
+    "c2": "Set appointments, no waiting",
+    "c3": "Grooming products at the counter",
+    "res_kicker": "Booking",
+    "res_titulo": "Book in three steps",
+    "res_texto": "Choose the service, day and time you prefer.",
+    "res_servico": "Service",
+    "res_dia": "Day",
+    "res_hora": "Time",
+    "res_botao": "Confirm booking",
+    "res_ok": "You're booked! <b>{servico}</b> on <b>{dia}</b> at <b>{hora}</b>."
+  }
+}

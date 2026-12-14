@@ -1,0 +1,66 @@
+  <!-- Traço Arquitetura (conceito). Seções: início, projetos com filtro, processo com planta que se desenha, contato. -->
+  <section class="hero" aria-labelledby="h-inicio">
+    <div class="mini-wrap">
+      <div class="hero-texto" data-rev>
+        <span class="kicker">{{hero_kicker}}</span>
+        <h1 id="h-inicio">{{hero_titulo}}</h1>
+        <p class="lead">{{hero_texto}}</p>
+        <a class="btn" href="#projetos">{{cta}}</a>
+      </div>
+      <div class="hero-arte traco-hero-arte" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+  </section>
+
+  <section class="ms" id="projetos" aria-labelledby="h-proj">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">{{proj_kicker}}</span><h2 id="h-proj">{{proj_titulo}}</h2></div>
+      <div class="chips" data-filtros="#galeria" role="group" aria-label="{{proj_filtrar}}" style="margin-bottom:28px">
+        <button type="button" class="chip" data-filtro="todos" aria-pressed="true">{{f_todos}}</button>
+        <button type="button" class="chip" data-filtro="res" aria-pressed="false">{{f_res}}</button>
+        <button type="button" class="chip" data-filtro="com" aria-pressed="false">{{f_com}}</button>
+        <button type="button" class="chip" data-filtro="int" aria-pressed="false">{{f_int}}</button>
+      </div>
+      <div class="galeria" id="galeria" data-rev>
+        <article class="obra" data-cat="res"><figure><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 120H180M40 120V70L100 30L160 70V120M80 120V90H120V120M55 80H75V98H55ZM125 80H145V98H125Z"/></svg></figure><h3>{{o1_nome}}</h3><p>{{f_res}} · {{o1_info}}</p></article>
+        <article class="obra" data-cat="int"><figure><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M30 30H170V120H30ZM30 95H170M60 95V75H110V95M130 95V55H155V95M45 45H85V70H45Z"/></svg></figure><h3>{{o2_nome}}</h3><p>{{f_int}} · {{o2_info}}</p></article>
+        <article class="obra" data-cat="res"><figure><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M15 120H185M30 120V60H170V120M30 60L50 40H150L170 60M30 85H170M60 120V95H90V120M110 95H150V110H110Z"/></svg></figure><h3>{{o3_nome}}</h3><p>{{f_res}} · {{o3_info}}</p></article>
+        <article class="obra" data-cat="com"><figure><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M30 120V40H170V120M20 120H180M30 60H170M50 120V80H95V120M110 80H150V105H110ZM60 40V25H140V40"/></svg></figure><h3>{{o4_nome}}</h3><p>{{f_com}} · {{o4_info}}</p></article>
+        <article class="obra" data-cat="int"><figure><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M25 25H175V125H25ZM100 25V125M25 75H100M120 45H160V80H120ZM40 95H85V110H40Z"/></svg></figure><h3>{{o5_nome}}</h3><p>{{f_int}} · {{o5_info}}</p></article>
+        <article class="obra" data-cat="com"><figure><svg viewBox="0 0 200 150" aria-hidden="true"><path d="M20 120H180M35 120V50L65 30H135L165 50V120M35 50H165M55 120V70H80V120M95 70H145V100H95Z"/></svg></figure><h3>{{o6_nome}}</h3><p>{{f_com}} · {{o6_info}}</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms" id="processo" aria-labelledby="h-proc">
+    <div class="mini-wrap duas">
+      <div>
+        <div class="ms-cab" data-rev><span class="kicker">{{proc_kicker}}</span><h2 id="h-proc">{{proc_titulo}}</h2></div>
+        <ol class="etapas" data-rev>
+          <li><h3>{{p1}}</h3><p>{{p1_texto}}</p></li>
+          <li><h3>{{p2}}</h3><p>{{p2_texto}}</p></li>
+          <li><h3>{{p3}}</h3><p>{{p3_texto}}</p></li>
+        </ol>
+      </div>
+      <svg class="planta" viewBox="0 0 200 160" aria-hidden="true">
+        <path pathLength="1" style="--o:0" d="M10 10H190V150H10Z"/><path pathLength="1" style="--o:1" d="M95 10V66M95 94V150"/>
+        <path pathLength="1" style="--o:2" d="M10 78H60M88 78H190"/><path pathLength="1" style="--o:3" d="M60 78Q60 52 86 52"/>
+        <path pathLength="1" style="--o:4" d="M95 66Q121 66 121 92"/><path pathLength="1" style="--o:5" d="M28 146H74M28 140H74"/>
+        <path pathLength="1" style="--o:6" d="M128 100H176V132H128Z"/><circle pathLength="1" style="--o:7" cx="48" cy="42" r="15"/>
+        <path pathLength="1" style="--o:8" d="M140 24H178V58H140Z"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="ms" id="contato" aria-labelledby="h-cont">
+    <div class="mini-wrap duas" style="align-items:start">
+      <div data-rev><span class="kicker">{{cont_kicker}}</span><h2 id="h-cont">{{cont_titulo}}</h2></div>
+      <form class="agenda form-grade" data-form-demo data-ok="{{cont_ok}}" data-demo="{{t_demo_envio}}">
+        <div class="campo"><label for="c-nome">{{c_nome}}</label><input id="c-nome" name="nome" autocomplete="name" required></div>
+        <div class="campo"><label for="c-email">{{c_email}}</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="campo inteiro"><label for="c-tipo">{{c_tipo}}</label><select id="c-tipo" name="tipo"><option>{{f_res}}</option><option>{{f_com}}</option><option>{{f_int}}</option></select></div>
+        <div class="campo inteiro"><label for="c-msg">{{c_msg}}</label><textarea id="c-msg" name="mensagem" required></textarea></div>
+        <button class="btn inteiro" type="submit">{{c_enviar}}</button>
+        <p class="aviso inteiro" data-saida role="status" tabindex="-1" hidden></p>
+      </form>
+    </div>
+  </section>

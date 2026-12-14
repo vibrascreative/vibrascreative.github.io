@@ -1,0 +1,248 @@
+{
+  "marca": "Atelier Nogal",
+  "cor_tema": "#221812",
+  "loja": {
+    "madeiras": [
+      {
+        "id": "nogueira",
+        "cor": "#5b3a26"
+      },
+      {
+        "id": "freijo",
+        "cor": "#a87a4f"
+      },
+      {
+        "id": "carvalho",
+        "cor": "#c9a67c"
+      }
+    ],
+    "produtos": [
+      {
+        "id": "cadeira",
+        "cat": "assento",
+        "brl": 2480,
+        "usd": 520
+      },
+      {
+        "id": "mesa",
+        "cat": "mesa",
+        "brl": 7900,
+        "usd": 1650
+      },
+      {
+        "id": "aparador",
+        "cat": "guardar",
+        "brl": 5600,
+        "usd": 1180
+      },
+      {
+        "id": "banqueta",
+        "cat": "assento",
+        "brl": 1350,
+        "usd": 290
+      },
+      {
+        "id": "estante",
+        "cat": "guardar",
+        "brl": 4200,
+        "usd": 880
+      },
+      {
+        "id": "centro",
+        "cat": "mesa",
+        "brl": 3100,
+        "usd": 650
+      }
+    ]
+  },
+  "pt": {
+    "descricao": "Projeto conceitual da VIBRAS Creative: loja online para um ateliê de móveis de madeira maciça.",
+    "nav": [
+      [
+        "#colecao",
+        "Coleção"
+      ],
+      [
+        "#atelie",
+        "O ateliê"
+      ]
+    ],
+    "hero_kicker": "Móveis em madeira maciça",
+    "hero_titulo": "Móveis para durar gerações.",
+    "hero_texto": "Peças feitas à mão, sob encomenda, com madeira certificada e acabamento natural.",
+    "cta": "Ver coleção",
+    "col_kicker": "Loja",
+    "col_titulo": "Coleção",
+    "col_texto": "Escolha a peça, a madeira e o acabamento.",
+    "col_filtrar": "Filtrar coleção",
+    "f_todos": "Todos",
+    "f_assento": "Assentos",
+    "f_mesa": "Mesas",
+    "f_guardar": "Armazenamento",
+    "col_aviso": "Loja de demonstração · valores ilustrativos · nenhum pagamento é processado.",
+    "at_kicker": "O ateliê",
+    "at_titulo": "Feito à mão, peça por peça.",
+    "at_texto": "Cada móvel nasce de um desenho simples e de madeiras escolhidas pelo veio. Os encaixes são feitos à mão e o acabamento é natural, para a peça ganhar beleza com o tempo.",
+    "a1": "Madeira de origem certificada",
+    "a2": "Encaixes tradicionais, sem parafusos aparentes",
+    "a3": "Produção sob encomenda",
+    "carrinho": "Carrinho",
+    "fechar": "Fechar",
+    "medidas": "Medidas",
+    "madeira": "Madeira",
+    "acabamento": "Acabamento",
+    "quantidade": "Quantidade",
+    "menos": "Diminuir quantidade",
+    "mais": "Aumentar quantidade",
+    "adicionar": "Adicionar ao carrinho",
+    "vazio": "Seu carrinho está vazio.",
+    "subtotal": "Subtotal",
+    "finalizar": "Finalizar compra",
+    "remover": "Remover",
+    "abrir_carrinho": "Carrinho, {n} itens",
+    "finalizar_aviso": "Esta é uma loja de demonstração criada pela VIBRAS Creative: nenhum pedido é feito e nenhum pagamento é cobrado.",
+    "moeda": "BRL",
+    "madeiras": {
+      "nogueira": "Nogueira",
+      "freijo": "Freijó",
+      "carvalho": "Carvalho"
+    },
+    "acabamentos": [
+      "Natural",
+      "Óleo escuro"
+    ],
+    "produtos": {
+      "cadeira": [
+        "Cadeira Aro",
+        "Assento",
+        "Encosto curvo em uma só peça e assento confortável para longas refeições.",
+        "45 × 52 × 80 cm"
+      ],
+      "mesa": [
+        "Mesa Raiz",
+        "Mesa de jantar",
+        "Tampo inteiriço com bordas suaves, para seis a oito lugares.",
+        "200 × 95 × 76 cm"
+      ],
+      "aparador": [
+        "Aparador Linho",
+        "Armazenamento",
+        "Portas de correr com puxadores entalhados na própria madeira.",
+        "160 × 42 × 78 cm"
+      ],
+      "banqueta": [
+        "Banqueta Seixo",
+        "Assento",
+        "Assento torneado e três pés, para cozinha ou balcão.",
+        "38 × 38 × 65 cm"
+      ],
+      "estante": [
+        "Estante Vão",
+        "Armazenamento",
+        "Prateleiras de alturas diferentes para livros e objetos.",
+        "90 × 35 × 180 cm"
+      ],
+      "centro": [
+        "Mesa de centro Lago",
+        "Mesa",
+        "Tampo orgânico e pés recuados, leve na sala.",
+        "110 × 65 × 38 cm"
+      ]
+    }
+  },
+  "en": {
+    "descricao": "VIBRAS Creative concept project: an online store for a solid-wood furniture workshop.",
+    "nav": [
+      [
+        "#colecao",
+        "Collection"
+      ],
+      [
+        "#atelie",
+        "The workshop"
+      ]
+    ],
+    "hero_kicker": "Solid wood furniture",
+    "hero_titulo": "Furniture built to last generations.",
+    "hero_texto": "Handmade pieces, made to order, with certified wood and a natural finish.",
+    "cta": "Shop the collection",
+    "col_kicker": "Shop",
+    "col_titulo": "Collection",
+    "col_texto": "Choose the piece, the wood and the finish.",
+    "col_filtrar": "Filter collection",
+    "f_todos": "All",
+    "f_assento": "Seating",
+    "f_mesa": "Tables",
+    "f_guardar": "Storage",
+    "col_aviso": "Demo store · illustrative prices · no payment is processed.",
+    "at_kicker": "The workshop",
+    "at_titulo": "Made by hand, piece by piece.",
+    "at_texto": "Every piece starts from a simple drawing and wood chosen for its grain. Joints are cut by hand and the finish is natural, so the piece grows more beautiful with time.",
+    "a1": "Wood from certified sources",
+    "a2": "Traditional joinery, no visible screws",
+    "a3": "Made to order",
+    "carrinho": "Cart",
+    "fechar": "Close",
+    "medidas": "Dimensions",
+    "madeira": "Wood",
+    "acabamento": "Finish",
+    "quantidade": "Quantity",
+    "menos": "Decrease quantity",
+    "mais": "Increase quantity",
+    "adicionar": "Add to cart",
+    "vazio": "Your cart is empty.",
+    "subtotal": "Subtotal",
+    "finalizar": "Checkout",
+    "remover": "Remove",
+    "abrir_carrinho": "Cart, {n} items",
+    "finalizar_aviso": "This is a demo store created by VIBRAS Creative: no order is placed and no payment is charged.",
+    "moeda": "USD",
+    "madeiras": {
+      "nogueira": "Walnut",
+      "freijo": "Freijó",
+      "carvalho": "Oak"
+    },
+    "acabamentos": [
+      "Natural",
+      "Dark oil"
+    ],
+    "produtos": {
+      "cadeira": [
+        "Aro Chair",
+        "Seating",
+        "A one-piece curved back and a comfortable seat for long dinners.",
+        "17.7 × 20.5 × 31.5 in"
+      ],
+      "mesa": [
+        "Raiz Table",
+        "Dining table",
+        "A solid top with softened edges, seating six to eight.",
+        "78.7 × 37.4 × 29.9 in"
+      ],
+      "aparador": [
+        "Linho Sideboard",
+        "Storage",
+        "Sliding doors with handles carved into the wood itself.",
+        "63 × 16.5 × 30.7 in"
+      ],
+      "banqueta": [
+        "Seixo Stool",
+        "Seating",
+        "A turned seat on three legs, for kitchen or counter.",
+        "15 × 15 × 25.6 in"
+      ],
+      "estante": [
+        "Vão Shelf",
+        "Storage",
+        "Shelves at varying heights for books and objects.",
+        "35.4 × 13.8 × 70.9 in"
+      ],
+      "centro": [
+        "Lago Coffee Table",
+        "Table",
+        "An organic top on recessed legs, light in the living room.",
+        "43.3 × 25.6 × 15 in"
+      ]
+    }
+  }
+}

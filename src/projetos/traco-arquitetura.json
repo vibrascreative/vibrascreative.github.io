@@ -1,0 +1,116 @@
+{
+  "marca": "Traço Arquitetura",
+  "cor_tema": "#F2F1EC",
+  "pt": {
+    "descricao": "Projeto conceitual da VIBRAS Creative: site para um escritório de arquitetura e interiores.",
+    "nav": [
+      [
+        "#projetos",
+        "Projetos"
+      ],
+      [
+        "#processo",
+        "Processo"
+      ],
+      [
+        "#contato",
+        "Contato"
+      ]
+    ],
+    "hero_kicker": "Arquitetura e interiores",
+    "hero_titulo": "Espaços que respiram.",
+    "hero_texto": "Residências, espaços comerciais e interiores desenhados a partir da luz, do terreno e da rotina de quem vai viver neles.",
+    "cta": "Ver projetos",
+    "proj_kicker": "Portfólio",
+    "proj_titulo": "Projetos",
+    "proj_filtrar": "Filtrar projetos",
+    "f_todos": "Todos",
+    "f_res": "Residencial",
+    "f_com": "Comercial",
+    "f_int": "Interiores",
+    "o1_nome": "Casa Ipê",
+    "o1_info": "320 m²",
+    "o2_nome": "Loft Centro",
+    "o2_info": "85 m²",
+    "o3_nome": "Casa Varanda",
+    "o3_info": "260 m²",
+    "o4_nome": "Café Grão",
+    "o4_info": "140 m²",
+    "o5_nome": "Estúdio Mar",
+    "o5_info": "60 m²",
+    "o6_nome": "Galeria Norte",
+    "o6_info": "410 m²",
+    "proc_kicker": "Como trabalhamos",
+    "proc_titulo": "Do traço à obra",
+    "p1": "Esboço",
+    "p1_texto": "Escuta, visita ao terreno e os primeiros traços à mão.",
+    "p2": "Projeto",
+    "p2_texto": "Plantas, maquete 3D e escolha dos materiais junto com você.",
+    "p3": "Obra",
+    "p3_texto": "Acompanhamento técnico até a entrega das chaves.",
+    "cont_kicker": "Contato",
+    "cont_titulo": "Vamos projetar o seu espaço.",
+    "c_nome": "Nome",
+    "c_email": "E-mail",
+    "c_tipo": "Tipo de projeto",
+    "c_msg": "Conte sobre o seu projeto",
+    "c_enviar": "Enviar mensagem",
+    "cont_ok": "Mensagem recebida! Retornaríamos em até dois dias úteis."
+  },
+  "en": {
+    "descricao": "VIBRAS Creative concept project: a website for an architecture and interior design studio.",
+    "nav": [
+      [
+        "#projetos",
+        "Projects"
+      ],
+      [
+        "#processo",
+        "Process"
+      ],
+      [
+        "#contato",
+        "Contact"
+      ]
+    ],
+    "hero_kicker": "Architecture and interiors",
+    "hero_titulo": "Spaces that breathe.",
+    "hero_texto": "Homes, commercial spaces and interiors designed around light, land and the daily life of the people who live in them.",
+    "cta": "See projects",
+    "proj_kicker": "Portfolio",
+    "proj_titulo": "Projects",
+    "proj_filtrar": "Filter projects",
+    "f_todos": "All",
+    "f_res": "Residential",
+    "f_com": "Commercial",
+    "f_int": "Interiors",
+    "o1_nome": "Ipê House",
+    "o1_info": "3,440 sq ft",
+    "o2_nome": "Downtown Loft",
+    "o2_info": "915 sq ft",
+    "o3_nome": "Veranda House",
+    "o3_info": "2,800 sq ft",
+    "o4_nome": "Grão Café",
+    "o4_info": "1,500 sq ft",
+    "o5_nome": "Sea Studio",
+    "o5_info": "645 sq ft",
+    "o6_nome": "North Gallery",
+    "o6_info": "4,410 sq ft",
+    "proc_kicker": "How we work",
+    "proc_titulo": "From sketch to site",
+    "p1": "Sketch",
+    "p1_texto": "Listening, a site visit and the first hand-drawn lines.",
+    "p2": "Design",
+    "p2_texto": "Floor plans, a 3D model and materials chosen together with you.",
+    "p3": "Build",
+    "p3_texto": "Technical supervision until the keys are handed over.",
+    "cont_kicker": "Contact",
+    "cont_titulo": "Let's design your space.",
+    "c_nome": "Name",
+    "c_email": "Email",
+    "c_tipo": "Project type",
+    "c_msg": "Tell us about your project",
+    "c_enviar": "Send message",
+    "cont_ok": "Message received! We would reply within two business days."
+  }
+}

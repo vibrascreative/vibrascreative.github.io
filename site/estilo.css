@@ -254,6 +254,7 @@ html:not(.js) .nichos { display: none; }
 .legenda-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .ver { font: 600 12px/1 var(--fonte-texto); letter-spacing: .08em; color: var(--texto); background: transparent; border: 1px solid var(--linha-forte); border-radius: 999px; padding: 0 16px; min-height: 36px; cursor: pointer; transition: background .4s, color .4s; white-space: nowrap; }
 .ver:hover { background: var(--champanhe); color: var(--preto); }
+a.ver { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
 @media (pointer: coarse) { .ver { min-height: 44px; } }
 .projeto-legenda p { margin: 0; font-size: 15px; }
 .projeto-legenda strong { color: var(--texto); font-weight: 500; }

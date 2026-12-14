@@ -523,7 +523,6 @@
         });
       };
       projetos.querySelectorAll(".projeto").forEach((art) => {
-        art.querySelector("[data-ver]").addEventListener("click", () => abrir(art));
         art.querySelector(".tela").addEventListener("click", () => abrir(art));
       });
       visor.querySelector(".visor-fechar").addEventListener("click", () => visor.close());

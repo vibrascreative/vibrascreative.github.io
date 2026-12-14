@@ -196,7 +196,8 @@
        No desktop a seção "prende" e a rolagem vertical anda o trilho na horizontal.
        No celular/tablet vira carrossel nativo com arraste (scroll-snap).
        O mini-site que chega ao centro "toca": rola sozinho por dentro (3 telas)
-       e ganha a animação do seu nicho. "Ver projeto" abre em tela cheia (<dialog>),
+       e ganha a animação do seu nicho. Clicar na tela abre uma prévia em tela cheia (<dialog>);
+       "Ver projeto" abre o mini-site completo em projetos/<slug>/ (src/projetos/).
        onde cada mini-site tem rolagem própria: elementos entram ao rolar e a
        animação do nicho é comandada pela rolagem (app.js → bloco 5, visor). -->
   <section id="projetos" class="projetos" aria-labelledby="t-projetos">
@@ -235,7 +236,7 @@
             </div></div>
           </div>
           <div class="painel projeto-legenda">
-            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><a class="ver" href="projetos/maison-calma/">{{ver_projeto}} <span aria-hidden="true">↗</span></a></div>
             <h3 id="p1-nome">Maison Calma</h3>
             <p><strong>{{p1_nicho}}</strong> · {{p1_texto}}</p>
           </div>
@@ -267,7 +268,7 @@
             </div></div>
           </div>
           <div class="painel projeto-legenda">
-            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><a class="ver" href="projetos/traco-arquitetura/">{{ver_projeto}} <span aria-hidden="true">↗</span></a></div>
             <h3 id="p2-nome">Traço Arquitetura</h3>
             <p><strong>{{p2_nicho}}</strong> · {{p2_texto}}</p>
           </div>
@@ -300,7 +301,7 @@
             </div></div>
           </div>
           <div class="painel projeto-legenda">
-            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><a class="ver" href="projetos/navalha-co/">{{ver_projeto}} <span aria-hidden="true">↗</span></a></div>
             <h3 id="p3-nome">Navalha &amp; Co.</h3>
             <p><strong>{{p3_nicho}}</strong> · {{p3_texto}}</p>
           </div>
@@ -333,7 +334,7 @@
             </div></div>
           </div>
           <div class="painel projeto-legenda">
-            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><button type="button" class="ver" data-ver>{{ver_projeto}} <span aria-hidden="true">↗</span></button></div>
+            <div class="legenda-topo"><span class="selo">{{selo_conceitual}}</span><a class="ver" href="projetos/atelier-nogal/">{{ver_projeto}} <span aria-hidden="true">↗</span></a></div>
             <h3 id="p4-nome">Atelier Nogal</h3>
             <p><strong>{{p4_nicho}}</strong> · {{p4_texto}}</p>
           </div>

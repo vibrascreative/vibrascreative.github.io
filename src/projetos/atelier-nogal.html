@@ -1,0 +1,83 @@
+  <!-- Atelier Nogal · móveis (conceito de loja). Seções: início, coleção com filtro, o ateliê.
+       Loja de demonstração: janela do produto (madeira, acabamento, quantidade) e carrinho salvo no navegador.
+       Nenhum pagamento é processado. -->
+<!--ACOES-->
+      <button class="carrinho-botao" type="button" aria-haspopup="dialog" aria-label="{{carrinho}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8zM9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="carrinho-rotulo">{{carrinho}}</span><b>0</b>
+      </button>
+<!--/ACOES-->
+  <section class="hero" aria-labelledby="h-inicio">
+    <div class="mini-wrap">
+      <div class="hero-texto" data-rev>
+        <span class="kicker">{{hero_kicker}}</span>
+        <h1 id="h-inicio">{{hero_titulo}}</h1>
+        <p class="lead">{{hero_texto}}</p>
+        <a class="btn" href="#colecao">{{cta}}</a>
+      </div>
+      <div class="hero-arte nogal-hero-arte" aria-hidden="true"><svg viewBox="0 0 200 200">{{arte_cadeira}}</svg></div>
+    </div>
+  </section>
+
+  <section class="ms" id="colecao" aria-labelledby="h-col">
+    <div class="mini-wrap">
+      <div class="ms-cab" data-rev><span class="kicker">{{col_kicker}}</span><h2 id="h-col">{{col_titulo}}</h2><p class="lead">{{col_texto}}</p></div>
+      <div class="chips" data-filtros="#produtos" role="group" aria-label="{{col_filtrar}}" style="margin-bottom:28px">
+        <button type="button" class="chip" data-filtro="todos" aria-pressed="true">{{f_todos}}</button>
+        <button type="button" class="chip" data-filtro="assento" aria-pressed="false">{{f_assento}}</button>
+        <button type="button" class="chip" data-filtro="mesa" aria-pressed="false">{{f_mesa}}</button>
+        <button type="button" class="chip" data-filtro="guardar" aria-pressed="false">{{f_guardar}}</button>
+      </div>
+      <div class="produtos" id="produtos" data-rev>{{produtos_html}}</div>
+      <p style="margin-top:28px;color:var(--suave);font-size:13px">{{col_aviso}}</p>
+    </div>
+  </section>
+
+  <section class="ms" id="atelie" aria-labelledby="h-atelie">
+    <div class="mini-wrap duas">
+      <div data-rev>
+        <span class="kicker">{{at_kicker}}</span>
+        <h2 id="h-atelie">{{at_titulo}}</h2>
+        <p class="lead" style="margin-top:20px">{{at_texto}}</p>
+        <ul class="lista-detalhes"><li>{{a1}}</li><li>{{a2}}</li><li>{{a3}}</li></ul>
+      </div>
+      <div class="amostras" data-rev>{{amostras_html}}</div>
+    </div>
+  </section>
+<!--FINAL-->
+<dialog class="janela" id="janela-produto" aria-labelledby="j-nome">
+  <button class="fechar" type="button" aria-label="{{fechar}}">×</button>
+  <div class="janela-grade">
+    <div class="janela-arte" data-j-arte></div>
+    <div class="janela-info">
+      <small class="kicker" style="margin:0" data-j-tipo></small>
+      <h2 id="j-nome" data-j-nome style="font-size:clamp(32px,4vw,48px)"></h2>
+      <p class="janela-preco" data-j-preco></p>
+      <p style="color:var(--suave)" data-j-desc></p>
+      <p style="font-size:14px"><b>{{medidas}}:</b> <span data-j-medidas></span></p>
+      <div class="campo"><span class="kicker" style="margin:0">{{madeira}} · <span data-j-madeira-nome></span></span>
+        <div class="madeiras" data-j-madeiras role="radiogroup" aria-label="{{madeira}}"></div></div>
+      <div class="campo"><span class="kicker" style="margin:0">{{acabamento}}</span>
+        <div class="chips" data-j-acabamentos role="radiogroup" aria-label="{{acabamento}}"></div></div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">
+        <div class="qtd" role="group" aria-label="{{quantidade}}"><button type="button" data-qtd="-1" aria-label="{{menos}}">−</button><output data-j-qtd>1</output><button type="button" data-qtd="1" aria-label="{{mais}}">+</button></div>
+        <button class="btn" type="button" data-adicionar style="flex:1">{{adicionar}}</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="janela gaveta" id="gaveta-carrinho" aria-labelledby="g-titulo">
+  <button class="fechar" type="button" aria-label="{{fechar}}">×</button>
+  <div class="gaveta-topo"><h2 id="g-titulo" style="font-size:34px">{{carrinho}}</h2></div>
+  <div style="overflow-y:auto"><p class="gaveta-vazia">{{vazio}}</p><ul class="gaveta-itens"></ul></div>
+  <div class="gaveta-rodape">
+    <div class="gaveta-total"><span>{{subtotal}}</span><span data-total></span></div>
+    <small>{{col_aviso}}</small>
+    <button class="btn" type="button" data-finalizar>{{finalizar}}</button>
+    <p class="aviso" data-aviso-final role="status" tabindex="-1" hidden>{{finalizar_aviso}}</p>
+  </div>
+</dialog>
+
+<script type="application/json" id="dados-loja">{{dados_loja}}</script>
+<!--/FINAL-->

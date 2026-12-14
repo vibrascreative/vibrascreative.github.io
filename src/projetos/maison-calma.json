@@ -1,0 +1,102 @@
+{
+  "marca": "Maison Calma",
+  "cor_tema": "#EFE6DC",
+  "pt": {
+    "descricao": "Projeto conceitual da VIBRAS Creative: site para uma clínica de estética, com tratamentos e agendamento online.",
+    "nav": [
+      [
+        "#tratamentos",
+        "Tratamentos"
+      ],
+      [
+        "#espaco",
+        "O espaço"
+      ],
+      [
+        "#agendar",
+        "Agendar"
+      ]
+    ],
+    "hero_kicker": "Clínica de estética",
+    "hero_titulo": "Cuidado que se vê de perto.",
+    "hero_texto": "Tratamentos faciais e corporais em um espaço pensado para desacelerar, com avaliação individual antes de cada protocolo.",
+    "cta": "Agendar avaliação",
+    "trat_kicker": "O que fazemos",
+    "trat_titulo": "Tratamentos",
+    "t1_nome": "Limpeza de pele",
+    "t1_tempo": "60 min",
+    "t1_texto": "Higienização profunda, extração cuidadosa e hidratação de acordo com o seu tipo de pele.",
+    "t2_nome": "Rejuvenescimento",
+    "t2_tempo": "75 min",
+    "t2_texto": "Protocolos que estimulam firmeza e viço, indicados depois da avaliação.",
+    "t3_nome": "Drenagem e bem-estar",
+    "t3_tempo": "50 min",
+    "t3_texto": "Massagem suave que reduz o inchaço e devolve leveza ao corpo.",
+    "t4_nome": "Cuidados pós-sol",
+    "t4_tempo": "45 min",
+    "t4_texto": "Hidratação intensa e calmante para a pele exposta ao sol e ao mar.",
+    "espaco_kicker": "O espaço",
+    "espaco_titulo": "Luz natural, silêncio e tempo para você.",
+    "espaco_texto": "Cada sala foi pensada para que o cuidado comece antes do tratamento: luz suave, aromas discretos e nenhuma pressa.",
+    "e1": "Salas individuais e reservadas",
+    "e2": "Chá e descanso depois do atendimento",
+    "e3": "Produtos escolhidos para cada tipo de pele",
+    "agenda_kicker": "Agendamento",
+    "agenda_titulo": "Agende sua avaliação",
+    "agenda_texto": "Escolha o tratamento, o dia e o horário. A confirmação chegaria pelo WhatsApp da clínica.",
+    "agenda_trat": "Tratamento",
+    "agenda_dia": "Dia",
+    "agenda_hora": "Horário",
+    "agenda_botao": "Solicitar horário",
+    "agenda_ok": "Pronto! Pedido de <b>{servico}</b> para <b>{dia}</b>, às <b>{hora}</b>."
+  },
+  "en": {
+    "descricao": "VIBRAS Creative concept project: a website for an aesthetics clinic, with treatments and online booking.",
+    "nav": [
+      [
+        "#tratamentos",
+        "Treatments"
+      ],
+      [
+        "#espaco",
+        "The space"
+      ],
+      [
+        "#agendar",
+        "Book"
+      ]
+    ],
+    "hero_kicker": "Aesthetics clinic",
+    "hero_titulo": "Care you can see up close.",
+    "hero_texto": "Facial and body treatments in a space designed to slow down, with an individual assessment before every protocol.",
+    "cta": "Book a consultation",
+    "trat_kicker": "What we do",
+    "trat_titulo": "Treatments",
+    "t1_nome": "Deep cleansing facial",
+    "t1_tempo": "60 min",
+    "t1_texto": "Deep cleansing, careful extraction and hydration matched to your skin type.",
+    "t2_nome": "Rejuvenation",
+    "t2_tempo": "75 min",
+    "t2_texto": "Protocols that boost firmness and glow, recommended after your assessment.",
+    "t3_nome": "Lymphatic drainage",
+    "t3_tempo": "50 min",
+    "t3_texto": "A gentle massage that reduces puffiness and brings lightness back to the body.",
+    "t4_nome": "After-sun care",
+    "t4_tempo": "45 min",
+    "t4_texto": "Intense, soothing hydration for skin exposed to sun and sea.",
+    "espaco_kicker": "The space",
+    "espaco_titulo": "Natural light, quiet and time for you.",
+    "espaco_texto": "Every room is designed so care begins before the treatment: soft light, subtle scents and no rush.",
+    "e1": "Private treatment rooms",
+    "e2": "Tea and rest after your session",
+    "e3": "Products chosen for each skin type",
+    "agenda_kicker": "Booking",
+    "agenda_titulo": "Book your consultation",
+    "agenda_texto": "Choose the treatment, day and time. Confirmation would arrive through the clinic's WhatsApp.",
+    "agenda_trat": "Treatment",
+    "agenda_dia": "Day",
+    "agenda_hora": "Time",
+    "agenda_botao": "Request appointment",
+    "agenda_ok": "All set! Request for <b>{servico}</b> on <b>{dia}</b> at <b>{hora}</b>."
+  }
+}
