@@ -1,6 +1,7 @@
 # Entrega · site VIBRAS Creative
 
 - **Endereço público:** https://vibrascreative.github.io/ (inglês: https://vibrascreative.github.io/en/)
+- **Demonstração na Vercel:** https://vibras-creative.vercel.app/ (projeto vibras-creative, time VIBRAS Creative; configuração em vercel.json, que serve a pasta site/)
 - **Hospedagem:** GitHub Pages, gratuito. Publicado pela automação "Publicar no GitHub Pages" (GitHub Actions).
 - **Repositório:** https://github.com/vibrascreative/vibrascreative.github.io (público)
   - ramo `main`: o site pronto, que é o que vai ao ar;

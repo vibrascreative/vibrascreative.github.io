@@ -1,0 +1,6 @@
+fonte
+src
+*.md
+brief.json
+publicar.sh
+.env*
