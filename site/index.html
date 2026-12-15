@@ -36,7 +36,7 @@
   <!-- Idioma automático: na primeira visita (sem escolha manual salva), quem tem o navegador em
        português vê a versão PT; os demais, a EN. Robôs de busca não são redirecionados.
        A escolha manual (PT | EN) fica salva e passa a valer sempre. -->
-  <script>(function(){try{if(localStorage.getItem("vibra-idioma")||navigator.webdriver||/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),q=l.indexOf("pt")===0?"pt":"en";if(q!=="pt")location.replace((q==="pt"?"./":"en/")+location.hash)}catch(e){}})()</script>
+  <script>(function(){try{var s=localStorage.getItem("vibra-idioma");if(navigator.webdriver||/bot|crawl|spider|slurp|lighthouse|preview|facebookexternalhit|whatsapp/i.test(navigator.userAgent))return;var l=(s||(navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase(),q=l.indexOf("pt")===0?"pt":"en";if(q!=="pt")location.replace((q==="pt"?"./":"en/")+location.hash)}catch(e){}})()</script>
 </head>
 <body>
 
@@ -78,7 +78,7 @@
 
       <div class="momento momento--1 ativo" data-de="0" data-ate="0.3">
         <div class="hero-texto">
-          <h1 class="titulo-abertura" lang="en">Where vision <br>meets <em>design.</em></h1>
+          <h1 class="titulo-abertura">Onde a visão <br>encontra o <em>design.</em></h1>
           <p class="apoio">Transformamos negócios em experiências digitais que conectam, impressionam e convertem.</p>
         </div>
       </div>
@@ -458,7 +458,7 @@
       <img src="assets/marca/v-simbolo.png" alt="" width="44" height="40" loading="lazy">
       <div>
         <span class="marca-texto" translate="no"><span class="marca-vibra">VIBRAS</span> <span class="marca-creative">Creative</span></span>
-        <span class="rodape-slogan" lang="en">Where vision meets design.</span>
+        <span class="rodape-slogan">Onde a visão encontra o design.</span>
       </div>
     </div>
     <p class="rodape-info">Estúdio digital · Atendimento online · Brasil e exterior</p>

@@ -19,6 +19,7 @@ Para adicionar um idioma (ex.: espanhol):
 Sem dependências além da biblioteca padrão do Python.
 """
 import json
+import os
 from urllib.parse import quote
 import math
 import re
@@ -27,7 +28,10 @@ from html import escape
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent
-SITE = SRC.parent / "site"
+# VIBRA_SAIDA: pasta de saída (padrão site/). VIBRA_PORTFOLIO=1: versão para Upwork e
+# plataformas, sem WhatsApp, Instagram nem formulário, e fora do Google (noindex).
+SITE = Path(os.environ["VIBRA_SAIDA"]).resolve() if os.environ.get("VIBRA_SAIDA") else SRC.parent / "site"
+PORTFOLIO = os.environ.get("VIBRA_PORTFOLIO") == "1"
 CHAMPANHE = "#E9D4BE"
 
 
@@ -214,11 +218,13 @@ def construir_projetos(cfg, idiomas):
             destino = SITE / prefixo / "projetos" / slug / "index.html"
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(html, encoding="utf-8")
-            print(f"OK  {destino.relative_to(SITE.parent)}")
+            print(f"OK  {destino}")
 
 
 def construir():
     cfg = ler_json(SRC / "site.json")
+    if PORTFOLIO:
+        cfg.update(instagram="", whatsapp="", contato={})
     modelo = (SRC / "pagina.html").read_text(encoding="utf-8")
     base = cfg.get("base_url", "").rstrip("/")
     idiomas = cfg["idiomas"]
@@ -239,6 +245,8 @@ def construir():
 
     for idi in idiomas:
         loc = ler_json(SRC / "locales" / f"{idi['codigo']}.json")
+        if PORTFOLIO:
+            loc["contato_texto"] = loc["portfolio_contato_texto"]
         raiz = "../" * idi["caminho"].count("/")
 
         # seletor de idiomas: link para a mesma página em cada idioma
@@ -312,10 +320,12 @@ def construir():
         if faltando:
             sys.exit(f"ERRO [{idi['codigo']}]: chaves sem texto no locale: {', '.join(sorted(faltando))}")
 
+        if PORTFOLIO:
+            html = html.replace("<head>", '<head>\n  <meta name="robots" content="noindex, follow">', 1)
         destino = SITE / idi["caminho"] / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
         destino.write_text(html, encoding="utf-8")
-        print(f"OK  {destino.relative_to(SITE.parent)}")
+        print(f"OK  {destino}")
 
     # config.js: só dados públicos (nenhuma credencial secreta entra aqui)
     contato = cfg.get("contato", {})
@@ -330,7 +340,11 @@ def construir():
     print("OK  site/config.js")
     construir_projetos(cfg, idiomas)
 
-    if base:
+    if PORTFOLIO:
+        (SITE / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+        (SITE / "sitemap.xml").unlink(missing_ok=True)
+        avisos = ["Versão portfólio: sem WhatsApp, Instagram e formulário (noindex)."]
+    elif base:
         urls = "".join(
             f"  <url><loc>{base}/{i['caminho']}</loc>"
             + "".join(f'<xhtml:link rel="alternate" hreflang="{o["lang"]}" href="{base}/{o["caminho"]}"/>' for o in idiomas)

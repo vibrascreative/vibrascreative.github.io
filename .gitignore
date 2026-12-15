@@ -13,3 +13,6 @@ __pycache__/
 .vercel
 .env*
 fonte/projetos/
+
+# versão portfólio (gerada por portfolio.sh)
+site-portfolio/
